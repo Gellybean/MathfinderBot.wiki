@@ -14,6 +14,11 @@ Usage:
 
 MF-Bot allows for basic mathematical operations using addition, subtraction, multiply, and divide.
 
+`d` `h` `l` `r`
+
+Dice expressions are an important part of any RPG expression engine. To roll two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the (h)ighest, you could do `2d20h1`.
+
+
 `=`
 
 Variable assignment is a key feature (ex. `STR_SCORE = 15` or `ATK = "1d20 + STR_SCORE"`). You can assign new vars using one of two main value types: numbers and strings. A `number` is simply a value 0-9. a `string` is a value enclosed in `"`. 
