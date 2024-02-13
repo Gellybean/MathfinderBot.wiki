@@ -10,9 +10,10 @@ Usage:
 
 ## Operators
 
-`+` `-` `*` `/`
+### `+` `-` `*` `/`
 
 MF-Bot allows for basic mathematical operations using addition, subtraction, multiply, and divide.
+
 
 `d` `h` `l` `r`
 
