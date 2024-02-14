@@ -53,8 +53,7 @@ Names applied to bonuses are arbitrary. Bonus types, on the other hand, are not.
 
 TYPELESS = 0
 ALCHEMICAL = 1
-            
-ARMOR = 2
+            ARMOR = 2
             
 CIRCUMSTANCE = 3
             
