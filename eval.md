@@ -52,7 +52,6 @@ The Bonus operators allow you to modify the bonus values of any stat. A `bonus` 
 Names applied to bonuses are arbitrary. Bonus types, on the other hand, are not.
 
 TYPELESS = 0
-
 ALCHEMICAL = 1
             
 ARMOR = 2
