@@ -49,7 +49,7 @@ Variable assignment is useful for tracking numbers and storing expressions. You 
 
 The Bonus operators allow you to modify the bonus values of any stat. A `bonus` is a sub-value of a stat that adds to the total. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE +$ EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE -$ EAGLES`. To simply check your enhancement bonus to a stat, you could type `CHA_SCORE $ ENHANCEMENT`.
 
-Names applied to bonuses are arbitrary. Bonus types, on the other hand, are not.
+Names applied to bonuses are arbitrary; Bonus-types are not. However, you can use their associated number instead of the full bonus-type, if you choose. 
 
 TYPELESS = 0            
 ALCHEMICAL = 1            
@@ -73,6 +73,8 @@ SIZE = 18
 TRAIT = 19        
 PENALTY = 20           
 BASE = 21
+
+
 
  
 
