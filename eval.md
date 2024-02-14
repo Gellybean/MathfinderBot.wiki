@@ -74,7 +74,7 @@ TRAIT = 19
 PENALTY = 20           
 BASE = 21
 
-`BASE` bonus-types are a special type that overrides *all* values related to a given stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
+The `BASE` bonus-types is a special type that overrides *all* values related to a given stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
 
  
 
