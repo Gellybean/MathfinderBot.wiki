@@ -21,7 +21,7 @@ Dice expressions are an important part of any RPG expression engine. To roll two
 
 ### Assignment ( `=` )
 
-Example:
+__Example__
 
 `STR_SCORE = 15` 
 
