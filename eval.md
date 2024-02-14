@@ -51,27 +51,27 @@ The Bonus operators allow you to modify the bonus values of any stat. A `bonus` 
 
 Names applied to bonuses are arbitrary. Bonus types, on the other hand, are not.
 
-TYPELESS = 0,            
-ALCHEMICAL = 1,            
-ARMOR = 2,            
-CIRCUMSTANCE = 3,            
-COMPETENCE = 4,           
-DEFLECTION = 5,            
-DODGE = 6,          
-ENHANCEMENT = 7,           
-INHERENT = 8,            
-INSIGHT = 9,            
-LUCK = 10,            
-MORALE = 11,            
-NATURAL = 12,            
-PROFANE = 13,           
-RACIAL = 14,            
-RESISTANCE = 15,           
-SACRED = 16,            
-SHIELD = 17,            
-SIZE = 18,           
-TRAIT = 19,        
-PENALTY = 20,           
+TYPELESS = 0            
+ALCHEMICAL = 1            
+ARMOR = 2            
+CIRCUMSTANCE = 3            
+COMPETENCE = 4           
+DEFLECTION = 5            
+DODGE = 6          
+ENHANCEMENT = 7           
+INHERENT = 8            
+INSIGHT = 9            
+LUCK = 10            
+MORALE = 11            
+NATURAL = 12            
+PROFANE = 13           
+RACIAL = 14            
+RESISTANCE = 15           
+SACRED = 16            
+SHIELD = 17            
+SIZE = 18           
+TRAIT = 19        
+PENALTY = 20           
 BASE = 21
 
  
