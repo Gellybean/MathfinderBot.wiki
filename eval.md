@@ -27,11 +27,15 @@ __Example__
 
 `ATK = "1d20 + STR_SCORE"`
 
-Variable assignment is useful for tracking numbers and storing expressions. You can assign new vars using one of two value types: numbers and strings. A `number` is simply a value 0-9. A `string` is a value enclosed in double-quotation marks `"` as noted in the example. 
+Variable assignment is useful for tracking numbers and storing expressions. You can assign new vars using one of two value types: numbers and strings. A 
 
-When you assign a number to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
+`number` is simply a value 0-9. When you assign a number to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
 
-When you assign a string to a var, it becomes an expression. An `expression` can be anything from a simple number to an expression that calls upon other expressions.
+A `string` is a value enclosed in double-quotation marks `"` as noted in the example. When you assign a string to a var, it becomes an expression.
+
+
+
+
 
 ### Bonus ( `$` `+$` `-$` )
 
