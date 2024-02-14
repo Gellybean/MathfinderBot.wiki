@@ -29,7 +29,7 @@ When you assign a string to a var, it becomes an expression. An `expression` can
 
 ### Bonus ( `$` `+$` `-$` )
 
-The Bonus operators allow you to modify the bonus values of any stat. A `bonus` is a sub-value of a stat that adds to the total. If you wanted to add a +4 enhancement bonus to your Charisma score, you could type `CHA_SCORE +$ EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE -$ EAGLES`. To simply check your enhancement bonus to a stat, you could type `CHA_SCORE $ ENHANCEMENT`.
+The Bonus operators allow you to modify the bonus values of any stat. A `bonus` is a sub-value of a stat that adds to the total. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE +$ EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE -$ EAGLES`. To simply check your enhancement bonus to a stat, you could type `CHA_SCORE $ ENHANCEMENT`.
 
  
 
