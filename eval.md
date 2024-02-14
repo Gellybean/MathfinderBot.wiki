@@ -22,6 +22,7 @@ Dice expressions are an important part of any RPG expression engine. To roll two
 ### Assignment ( `=` )
 
 Example:
+
 `STR_SCORE = 15` 
 
 `ATK = "1d20 + STR_SCORE"`
