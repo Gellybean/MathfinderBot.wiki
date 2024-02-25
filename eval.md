@@ -41,7 +41,7 @@ Variable assignment is useful for tracking numbers and storing expressions. You 
 
 **Usage**
 
-`$` — `STAT_VALUE $ BONUS_TYPE`
+`$?` — `STAT_VALUE $ BONUS_TYPE`
 
 `+$` — `STAT_VALUE +$ NAME:BONUS_TYPE:NUMBER`
 
