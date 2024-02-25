@@ -17,7 +17,7 @@ MF-Bot allows for basic mathematical operations using addition, subtraction, mul
 
 ### Dice ( `d` `h` `l` `r` )
 
-Dice expressions are an important part of any RPG expression engine. To roll two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the (h)ighest, you could do `2d20h1`. In order to keep the (l)owest, the expression would be `2d20l1` instead. As another example, if you wanted to roll 2d6 and (r)eroll any 1s that come up: `2d6r1`
+Generating random numbers through simulated dice rolls. To "roll" two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the (h)ighest, you could do `2d20h1`. In order to keep the (l)owest, the expression would be `2d20l1` instead. As another example, if you wanted to roll 2d6 and (r)eroll any 1s that come up: `2d6r1`
 
 ### Assignment ( `=` )
 
