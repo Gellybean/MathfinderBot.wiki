@@ -19,11 +19,13 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 ## Assignment ( `=` )
 
-> ````STAT = 15```` 
+> ```STAT = 15``` 
 
-> ```EXPRESSION = `1d20 + STR_SCORE` ```
+> ``` `EXPRESSION = `1d20 + STR_SCORE` ```
 
 > ```STRING = "Hello There"```
+
+> ```BONUS = $CATS_GRACE:ENHANCEMENT:4```
 
 Variable assignment can be used for tracking numbers, storing expressions, and keeping general information. These data types are as follows: 
 
