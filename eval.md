@@ -81,9 +81,9 @@ Bonus types can be called by their name or associated number. They are as follow
 <sub>SIZE = 18</sub>           
 <sub>TRAIT = 19</sub>        
 <sub>PENALTY = 20</sub>           
-<sub>BASE = 21</sub>
+<sub>OVERRIDE = 21</sub>
 
-**Note** — The BASE bonus-type is a special type that overrides the *entire* value of a stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
+**Note** — The OVERRIDE bonus-type changes the *entire* value of a stat while applied. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind. Only 1 of these bonuses can be active on a given stat at any time. 
 
 
 
