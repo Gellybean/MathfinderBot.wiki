@@ -39,7 +39,9 @@ When you assign a number [0-9] to a var, it becomes a stat. A `stat` is a specia
 
 You assign strings using double quotation marks `"` Strings are text values with the added feature of expression evaluation by encapsulating your expressions inside `{ }` brackets. Ex. `"This string evaluates a {value}"`
 
+`Expression`
 
+Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are assigned using the backtick ```  
 
 
 
