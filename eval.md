@@ -57,7 +57,7 @@ The `NAME` portion can be used to remove bonuses from 1 or multiple stats at a t
 
 Bonus types can be called by their name or associated number. They are as follows:
 
-EMPTY = -1            
+<sub>EMPTY = -1</sub>            
 TYPELESS = 0            
 ALCHEMICAL = 1            
 ARMOR = 2            
