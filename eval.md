@@ -31,7 +31,7 @@ Variable assignment can be used for tracking numbers, storing expressions, and k
 
 #### `Stat` 
 
-When you assign a number [0-9] to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
+When you assign a number [0-9] to a var, it becomes a stat. A stat is a special type of number which can store sub-values that represent bonuses to that stat.
 
 #### `Expression`
 
@@ -42,10 +42,7 @@ Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are
 Strings are text values. You assign strings by encapsulating a message in double quotation marks `"`.  `"This is a string"`
 
 **String Interpolation** — Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. Ex. `"This string evaluates a stored {value}"`
-
    
-
-
 
 ### Bonus (`$`)
 
