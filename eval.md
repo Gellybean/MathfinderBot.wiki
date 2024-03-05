@@ -39,7 +39,7 @@ Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are
 
 Strings are text values. You assign strings by encapsulating a message in double quotation marks `"`.  `"This is a string"`
 
-**String Interpolation** — Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. Ex. `"This string evaluates a stored {value}"`
+**String Interpolation** — Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
    
 
 ## Bonus (`$`)
