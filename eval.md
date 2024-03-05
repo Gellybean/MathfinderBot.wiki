@@ -33,7 +33,7 @@ When you assign a number [0-9] to a var, it becomes a stat. A stat is a special 
 
 ### `Expression`
 
-Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are represented by an expression surrounded by backticks ``` ` ```. `1d20 + 5` ``` 
+Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are represented by an expression surrounded by backticks ``` ` ```. ``` `1d20 + 5` ``` 
 
 ### `String`
 
