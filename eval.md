@@ -1,5 +1,3 @@
-# Evaluate
-
 Usage:
 /eval `expr`
 
@@ -8,18 +6,18 @@ Usage:
 
 `/eval` is the core of MF-Bot. It evaluates any expression and returns a value, as well as any additional information such as dice roll summaries and errors.
 
-## Operators
+# Operators
 
 ### Basic Math ( `+` `-` `*` `/` )
 
 MF-Bot allows for basic mathematical operations using addition, subtraction, multiply, and divide.
 
 
-### Dice ( `d` `h` `l` `r` )
+## Dice ( `d` `h` `l` `r` )
 
 Generating random numbers through simulated dice rolls. To "roll" two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the (h)ighest, you could do `2d20h1`. In order to keep the (l)owest, the expression would be `2d20l1` instead. As another example, if you wanted to roll 2d6 and (r)eroll any 1s that come up: `2d6r1`
 
-### Assignment ( `=` )
+## Assignment ( `=` )
 
 > ````VALUE = 15```` 
 
@@ -29,22 +27,22 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 Variable assignment can be used for tracking numbers, storing expressions, and keeping general information. These data types are as follows: 
 
-#### `Stat` 
+### `Stat` 
 
 When you assign a number [0-9] to a var, it becomes a stat. A stat is a special type of number which can store sub-values that represent bonuses to that stat.
 
-#### `Expression`
+### `Expression`
 
 Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are assigned using the backtick ``` ` ```, such as ``` EXPR = `1d20 + 5` ``` 
 
-#### `String`
+### `String`
 
 Strings are text values. You assign strings by encapsulating a message in double quotation marks `"`.  `"This is a string"`
 
 **String Interpolation** — Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. Ex. `"This string evaluates a stored {value}"`
    
 
-### Bonus (`$`)
+## Bonus (`$`)
 
 **Usage**
 
