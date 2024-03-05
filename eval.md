@@ -48,7 +48,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 `$` — `$NAME:BONUS_TYPE:NUMBER`
 
-`$?` — `STAT_VALUE $? BONUS_TYPE`
+`$?` — `STAT $? BONUS_TYPE`
 
 The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE - $EAGLES`.
 
