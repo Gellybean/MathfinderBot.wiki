@@ -29,11 +29,13 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 > ```STRING = "Hello There"```
 
-Variable assignment can be used for tracking numbers, storing expressions, and general information. These data types are as follows: 
+Variable assignment can be used for tracking numbers, storing expressions, and keeping general information. These data types are as follows: 
 
-`number` is simply a value 0-9. When you assign a number to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
+`Stat` 
+When you assign a number [0-9] to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
 
-`string` is a value enclosed in double-quotation marks `"` as noted in the example. When you assign a string to a var, it becomes an expression.
+`String` 
+You assign strings using double quotation marks `"` Strings are text values with the added feature of expression evaluation by encapsulating your expressions inside `{ }` brackets. Ex. `"This string evaluates a {value}"`
 
 
 
