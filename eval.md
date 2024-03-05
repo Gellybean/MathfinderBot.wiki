@@ -56,7 +56,7 @@ the `NAME` portion of a bonus value is arbitrary. It can be used to remove bonus
 
 Bonus types can be called by their name or associated number. They are as follows:
 
-EMPTY = -1
+EMPTY = -1            
 TYPELESS = 0            
 ALCHEMICAL = 1            
 ARMOR = 2            
