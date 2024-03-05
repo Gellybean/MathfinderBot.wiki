@@ -23,7 +23,7 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 **Example**
 
-`STR_SCORE = 15` 
+> ````STR_SCORE = 15```` 
 
 > ```ATK = `1d20 + STR_SCORE` ```
 
