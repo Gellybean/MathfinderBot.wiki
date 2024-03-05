@@ -29,7 +29,7 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 > ```STRING = "Hello There"```
 
-Variable assignment is useful for tracking numbers and storing expressions. You can assign new vars using one of two value types: numbers and strings. 
+Variable assignment can be used for tracking numbers, storing expressions, and general information. These data types are as follows: 
 
 `number` is simply a value 0-9. When you assign a number to a var, it becomes a stat. A `stat` is a special type of number which can store sub-values that represent bonuses to that stat.
 
