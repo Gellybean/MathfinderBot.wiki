@@ -23,9 +23,11 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 **Example**
 
-> ````STR_SCORE = 15```` 
+> ````VALUE = 15```` 
 
-> ```ATK = `1d20 + STR_SCORE` ```
+> ```EXPRESSION = `1d20 + STR_SCORE` ```
+
+> ```STRING = "Hello There"```
 
 Variable assignment is useful for tracking numbers and storing expressions. You can assign new vars using one of two value types: numbers and strings. 
 
