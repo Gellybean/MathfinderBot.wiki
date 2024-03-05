@@ -55,7 +55,7 @@ Usage: `$NAME:BONUS_TYPE:VALUE`
 
 The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
-The `NAME` portion can be used to remove bonuses from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `STAT_NAME -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
+The `NAME` portion can be used to remove bonuses from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `AC_BONUS -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
 
 Bonus types can be called by their name or associated number. They are as follows:
 
