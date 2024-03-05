@@ -45,20 +45,21 @@ Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are
 
 
 
-### Bonus ( `$` `+$` `-$` )
+### Bonus (`$`)
 
 **Usage**
 
-`$?` — `STAT_VALUE $ BONUS_TYPE`
+`$` — `$NAME:BONUS_TYPE:NUMBER`
 
-`+$` — `STAT_VALUE +$ NAME:BONUS_TYPE:NUMBER`
+`$?` — `STAT_VALUE $? BONUS_TYPE`
 
-`-$` — `STAT_VALUE -$ NAME`
+The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE - $EAGLES`.
 
-The Bonus operators allow you to modify the bonus values of any stat. A `bonus` is a sub-value of a stat that adds to the total. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE +$ EAGLES:ENHANCEMENT:4`. To remove this bonus: `CHA_SCORE -$ EAGLES`. To simply check your enhancement bonus to a stat, you could type `CHA_SCORE $ ENHANCEMENT`.
+the `NAME` portion of a bonus value is arbitrary. It can be used to remove bonuses from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `STAT_NAME -= $HASTE`. If you wanted to remove it from all stats, you could type `-$HASTE`.
 
-Names applied to bonuses are arbitrary; Bonus-types are not. However, you can use their associated number instead of the full bonus-type. 
+Bonus types can be called by their name or associated number. They are as follows:
 
+EMPTY = -1
 TYPELESS = 0            
 ALCHEMICAL = 1            
 ARMOR = 2            
@@ -82,7 +83,9 @@ TRAIT = 19
 PENALTY = 20           
 BASE = 21
 
-The `BASE` bonus-type is a special type that overrides *all* values related to a given stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
+The BASE bonus-type is a special type that overrides the *entire* value of a stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
+
+
 
  
 
