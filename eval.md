@@ -19,7 +19,7 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 ## Assignment ( `=` )
 
-> ````VALUE = 15```` 
+> ````STAT = 15```` 
 
 > ```EXPRESSION = `1d20 + STR_SCORE` ```
 
