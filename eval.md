@@ -41,7 +41,7 @@ You assign strings using double quotation marks `"` Strings are text values with
 
 `Expression`
 
-Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are assigned using the backtick ```  
+Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are assigned using the backtick ``` ` ```   
 
 
 
