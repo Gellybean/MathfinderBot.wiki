@@ -43,7 +43,7 @@ Strings are text values. You assign strings by encapsulating a message in double
    
 > ### Bonus
 
-`$NAME:BONUS_TYPE:NUMBER`
+Usage — `$NAME:BONUS_TYPE:NUMBER`
 
 The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
