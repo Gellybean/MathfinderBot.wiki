@@ -27,15 +27,15 @@ Generating random numbers through simulated dice rolls. To "roll" two twenty-sid
 
 Variable assignment can be used for tracking numbers, storing expressions, and keeping general information. These data types are as follows: 
 
-### `Stat` 
+### > `Stat` 
 
 When you assign a number [0-9] to a var, it becomes a stat. A stat is a special type of number which can store sub-values that represent bonuses to that stat.
 
-### `Expression`
+### > `Expression`
 
 Expressions are simply stored evaluations, such as `1+1` or `1d20 + 5`. They are represented by an expression surrounded by backticks ``` ` ```, such as ``` `1d20 + 5` ``` 
 
-### `String`
+### > `String`
 
 Strings are text values. You assign strings by encapsulating a message in double quotation marks `"`.  `"This is a string"`
 
