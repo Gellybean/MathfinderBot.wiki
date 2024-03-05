@@ -43,11 +43,17 @@ Strings are text values. You assign strings by encapsulating a message in double
    
 > ### Bonus
 
-Usage — `$NAME:BONUS_TYPE:NUMBER`
+Usage: `$NAME:BONUS_TYPE:VALUE`
+
+*var* `NAME` — Given name of bonus. This can be any valid variable name. *required*
+
+*number* `BONUS_TYPE` — valid return values are -1 to 21.
+
+*number* `VALUE` — Bonus amount.
 
 The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
-the `NAME` portion of a bonus is arbitrary. The name can be used to remove bonuses from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `STAT_NAME -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
+The `Name` portion can be used to remove bonuses from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `STAT_NAME -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
 
 Bonus types can be called by their name or associated number. They are as follows:
 
