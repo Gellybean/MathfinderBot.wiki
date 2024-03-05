@@ -8,7 +8,7 @@ Usage:
 
 # Operators
 
-### Basic Math ( `+` `-` `*` `/` )
+## Basic Math ( `+` `-` `*` `/` )
 
 MF-Bot allows for basic mathematical operations using addition, subtraction, multiply, and divide.
 
