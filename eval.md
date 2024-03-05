@@ -41,8 +41,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 **String Interpolation** — Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
    
-
-## Bonus (`$`)
+> ### Bonus
 
 **Usage**
 
