@@ -45,11 +45,11 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 Usage: `$NAME:BONUS_TYPE:VALUE`
 
-*var* `NAME` — Given name of bonus. This can be any valid variable name. *required*
+> *var* `NAME` — Given name of bonus. This can be any valid variable name. *required*
 
-*number* `BONUS_TYPE` — valid return values are -1 to 21.
+> *number* `BONUS_TYPE` — valid return values are -1 to 21.
 
-*number* `VALUE` — Bonus amount.
+> *number* `VALUE` — Bonus amount.
 
 The Bonus type allows you to create bonus values that you can apply to stats. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
