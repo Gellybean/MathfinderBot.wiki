@@ -58,28 +58,28 @@ The `NAME` portion can be used to remove bonuses from 1 or multiple stats at a t
 Bonus types can be called by their name or associated number. They are as follows:
 
 <sub>EMPTY = -1</sub>            
-TYPELESS = 0            
-ALCHEMICAL = 1            
-ARMOR = 2            
-CIRCUMSTANCE = 3            
-COMPETENCE = 4           
-DEFLECTION = 5            
-DODGE = 6          
-ENHANCEMENT = 7           
-INHERENT = 8            
-INSIGHT = 9            
-LUCK = 10            
-MORALE = 11            
-NATURAL = 12            
-PROFANE = 13           
-RACIAL = 14            
-RESISTANCE = 15           
-SACRED = 16            
-SHIELD = 17            
-SIZE = 18           
-TRAIT = 19        
-PENALTY = 20           
-BASE = 21
+<sub>TYPELESS = 0</sub>            
+<sub>ALCHEMICAL = 1</sub>            
+<sub>ARMOR = 2</sub>            
+<sub>CIRCUMSTANCE = 3</sub>            
+<sub>COMPETENCE = 4</sub>           
+<sub>DEFLECTION = 5</sub>            
+<sub>DODGE = 6</sub>          
+<sub>ENHANCEMENT = 7</sub>           
+<sub>INHERENT = 8</sub>            
+<sub>INSIGHT = 9</sub>            
+<sub>LUCK = 10</sub>            
+<sub>MORALE = 11</sub>            
+<sub>NATURAL = 12</sub>            
+<sub>PROFANE = 13</sub>           
+<sub>RACIAL = 14</sub>            
+<sub>RESISTANCE = 15</sub>           
+<sub>SACRED = 16</sub>            
+<sub>SHIELD = 17</sub>            
+<sub>SIZE = 18</sub>           
+<sub>TRAIT = 19</sub>        
+<sub>PENALTY = 20</sub>           
+<sub>BASE = 21</sub>
 
 **Note** — The BASE bonus-type is a special type that overrides the *entire* value of a stat. While rare in a game of Pathfinder, this can be useful for anything that sets a particular value to a specific number, such as Feeblemind.
 
