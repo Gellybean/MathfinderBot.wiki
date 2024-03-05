@@ -37,7 +37,9 @@ When you assign a number [0-9] to a var, it becomes a stat. A `stat` is a specia
 
 `String`
 
-You assign strings by encapsulating a message in double quotation marks `"` Strings are text values with the added feature of expression evaluation by encapsulating your expressions inside `{ }` brackets. Ex. `"This string evaluates a {value}"`
+You assign strings by encapsulating a message in double quotation marks `"`. Strings are text values. `"This is a string"`
+
+*String Interpolation* Strings have the added feature of substitution by encapsulating your expressions inside the string using `{ }` brackets. Ex. `"This string evaluates a stored {value}"`
 
 `Expression`
 
