@@ -8,4 +8,4 @@ Type `/eval` and enter an expression. Then you'll get something like this:
 
 ![Screenshot 2024-03-05 220255](https://github.com/Gellybean/MathfinderBot/assets/10622391/66c35ba5-14df-4ce5-930c-ba9a115e99f5)
 
-**Tip** — Pressing TAB while using slash-commands lets you navigate to the next field. typing '/eval' and pressing TAB should take you to directly to the `expr` field.
+**Tip** — [On the desktop client] Pressing TAB while using slash-commands lets you navigate to the next field. typing '/eval' and pressing TAB should take you to directly to the `expr` field.
