@@ -45,7 +45,7 @@ Strings are text values. You assign strings by encapsulating a message in double
    
 > ### Bonus
 
-Usage: `$NAME:BONUS_TYPE:VALUE`
+Syntax: `$NAME:BONUS_TYPE:VALUE`
 
 > *var* `NAME` [*required*] — Given name of bonus. This can be any valid variable name. 
 
