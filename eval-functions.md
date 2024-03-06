@@ -1,6 +1,8 @@
-#Functions
+# Functions
 
 Mathfinder comes with a number of built-in functions:
+
+## 
 
 > abs(number)
 
