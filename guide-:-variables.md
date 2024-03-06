@@ -47,10 +47,32 @@ Okay. That's pretty dang accurate now.
 
 A value like `ATK_BONUS` is a good way to utilize bonuses. Let's say you get a +1 weapon.
 
-- Add `ATK_BONUS += $WEAPON:ENHANCEMENT:1`
-- Remove `ATK_BONUS -= $WEAPON`
+- Add — `ATK_BONUS += $WEAPON:ENHANCEMENT:1`
+- Remove — `ATK_BONUS -= $WEAPON`
 
-This gives you a *+1 enhancement bonus* to your ATK_BONUS stat.
+This gives you a *+1 enhancement bonus* to your ATK_BONUS stat. You could instead set the ATK_BONUS manually each time you receive/lose a bonus or penalty, but this will help you track your bonuses accurately. When /eval'ing a lone stat, it will give you an output of all bonuses applied to it.
+
+Bonuses help with tricky values specifically. For instance, calculating CMD. This is how it's worded:
+
+```CMD = 10 + Base attack bonus + Strength modifier + Dexterity modifier + special size modifier + miscellaneous modifiers```
+
+with the added caveat:
+
+```A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature's AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.```
+
+This is not exactly trivial when dealing with all the bonuses.
+
+Here is how a standard character sheet handles this evaluation:
+
+`"10 + BAB + D_STR + D_DEX + CMD_BONUS + ((AC_BONUS $? CIRCUMSTANCE) + (AC_BONUS $? DEFLECTION) + (AC_BONUS $? DODGE) + (AC_BONUS $? INSIGHT) + (AC_BONUS $? LUCK) + (AC_BONUS $? MORALE) + (AC_BONUS $? PROFANE) + (AC_BONUS $? SACRED)) - SIZE_MOD"`
+
+This is insane, but fairly accurate.
+
+
+
+
+
+
 
 
 
