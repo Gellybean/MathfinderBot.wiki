@@ -12,7 +12,7 @@ Usage:
 
 ## Math ( `+` `-` `*` `/` )
 
-It's in the name. Mathfinder allows you to perform basic mathematical operations using addition, subtraction, multiply, and divide.
+It's in the name. Mathfinder allows you to perform basic mathematical operations using addition, subtraction, multiply, and divide. Keep in mind, numbers in MF-Bot are integers only, so any operations applied to them return whole numbers only.
 
 
 ## Dice ( `d` `h` `l` `r` )
