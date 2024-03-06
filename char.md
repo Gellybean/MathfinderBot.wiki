@@ -1,4 +1,4 @@
-**HOLD UP** — You don't actually need to create a new char to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need. It will be saved like any other character.
+**HOLD UP** — You don't actually need to create a new character to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need. It will be saved like any other character.
 
 # /char
 
