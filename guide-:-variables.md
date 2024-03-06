@@ -1,6 +1,4 @@
-*This guide assumes you want to utilize value tracking in some form, but find the standard (Pathfinder) sheet unnecessarily complicated, or not complicated enough.*
-
-# Starting from Scratch
+# Variables
 
 The main purpose of a character sheet is to store values and expressions so you can reference them later. These are your Variables.
 
