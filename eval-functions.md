@@ -1,1 +1,15 @@
-placeholder
+#Functions
+
+Mathfinder comes with a number of built-in functions:
+
+abs(number) — Sets number to its absolute value
+
+clamp(number, min, max) — clamps a value to min and max
+
+max(number, number) — Gets the highest of two numbers
+
+min(number, number) — Gets the lowest of two numbers
+
+mod(number) — Gets the modifier of an attribute
+
+rand(number, number) — Generates a random number between two values
