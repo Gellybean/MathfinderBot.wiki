@@ -19,7 +19,7 @@ Why use vars at all, when you could just /eval `1d20+4`?
 A character sheet can contain many layers of evaluation, but more often than not, you just need to track a few numbers and add them to dice rolls. Keep it simple. Or don't...
 
 
-# Going Deeper
+## Going Deeper
 
 *At this point, you're probably better off importing a character from a character-builder like Pathbuilder or PCGen. Or at the very least, using the built-in character sheet from using /char with the `New` action. If you're looking for something more complex than that—this is a good start.*
 
@@ -44,7 +44,7 @@ This is pretty good for getting an accurate total. You may wish to account for S
 
 Okay. That's pretty dang accurate now.
 
-## Bonuses
+### Bonuses
 
 A value like `ATK_BONUS` is a good way to utilize bonuses. Let's say you get a +1 weapon.
 
