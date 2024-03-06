@@ -58,7 +58,7 @@ Bonuses help with tricky values specifically. For instance, calculating CMD. Thi
 
 with the added caveat:
 
-> A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature's AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.```
+> A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature's AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.
 
 This is not exactly trivial when dealing with all the bonuses.
 
