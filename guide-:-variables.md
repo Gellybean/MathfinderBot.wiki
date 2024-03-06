@@ -35,7 +35,7 @@ We now have a reasonable basis for calculating an attack bonus. `STR` and `BAB` 
 
 `ATK_BONUS = 0` 
 
-Now we can do something like ```ATK_STR =`STR_MOD + BAB + ATK_BONUS` ``` to get our attack bonus when using Strength-based weapons. 
+Now we can do something like ```ATK_STR =`STR + BAB + ATK_BONUS` ``` to get our attack bonus when using Strength-based weapons. 
 
 This is pretty good for getting an accurate total. You may wish to account for Strength damage as well.
 
