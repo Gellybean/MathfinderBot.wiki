@@ -2,7 +2,7 @@
 
 # /char
 
-If you want to utilize the more advanced features of MF-Bot, creating a new character is a good start. 
+If you want to manage an entire character sheet, creating a new character is a good start. 
 
 ![Screenshot 2024-03-05 222436](https://github.com/Gellybean/MathfinderBot/assets/10622391/aa91d659-f72a-4506-ac9c-39ed4d4838c4)
 
