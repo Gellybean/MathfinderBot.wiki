@@ -1,4 +1,4 @@
-*With the assumption that you want to utilize some value tracking without creating a standard (Pathfinder) character sheet, this guide should help you out.*
+*This guide assumes you want to utilize value tracking in some form, but find the standard (Pathfinder) sheet either too complicated, or not complicated enough.*
 
 # Starting from Scratch
 
@@ -18,10 +18,22 @@ Maybe that's too much. You could instead just create a value that stores your ov
 
 Why use vars at all, when you could just /eval `1d20+4`?
 
-A character sheet can contain many layers of evaluation, but more often than not, you just need to track a few numbers and add them to dice rolls. Keep it simple. Or don't.
+A character sheet can contain many layers of evaluation, but more often than not, you just need to track a few numbers and add them to dice rolls. Keep it simple. Or don't...
 
 
+## Going Deeper
 
+*At this point, you're probably better off importing a character from a character-builder like Pathbuilder or PCGen. Or at the very least, using the built-in character sheet from using /char with the `New` action. If you're looking for something more complex than that—this is a good start.*
+
+So, let's take the previous example and take it one level of complexity higher...
+
+Setting your Strength modifier directly is fine for simplicity—it gets to the important part. However, you could calculate your STR_MOD using a STR_SCORE.
+
+- `STR_SCORE = 17`
+
+- `STR_MOD = mod(STR_SCORE)` [mod() is a built-in function. check these out at
+
+mod() is a special built-in function that can derive this modifier for you (integer math is weird). 
 
 
 
