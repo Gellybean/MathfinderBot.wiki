@@ -6,6 +6,8 @@ Usage:
 
 `/eval` is the core of MF-Bot. It evaluates any expression and returns a value, as well as any additional information such as dice roll summaries and errors.
 
+![Screenshot 2024-03-06 094948](https://github.com/Gellybean/MathfinderBot/assets/10622391/931f3de9-f671-415e-aded-ba7435650182)
+
 # Operators
 
 ## Basic Math ( `+` `-` `*` `/` )
