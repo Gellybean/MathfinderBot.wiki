@@ -7,3 +7,6 @@ Mathfinder has a lot of options, but using it for basic things like dice rolls i
 Type `/eval` and enter an expression. Then you'll get something like this:
 
 ![Screenshot 2024-03-05 220255](https://github.com/Gellybean/MathfinderBot/assets/10622391/66c35ba5-14df-4ce5-930c-ba9a115e99f5)
+
+
+You've now used MF-Bot!
