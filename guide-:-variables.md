@@ -26,7 +26,6 @@ A character sheet can contain many layers of evaluation, but more often than not
 Setting your Strength modifier directly is fine for simplicity—it gets to the important number. However, you could calculate your Strength modifier using a STR_SCORE.
 
 - `STR_SCORE = 17`
-
 - ```STR = `mod(STR_SCORE)` ```
 
 `mod()` is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions).
