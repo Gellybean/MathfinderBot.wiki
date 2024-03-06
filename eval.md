@@ -47,7 +47,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 Syntax: `$NAME:TYPE:VALUE`
 
-> `NAME` [*required*] — Given name of bonus. This can be any valid variable name. 
+> `NAME` [*required*] — Given name of bonus. This value can be any valid variable name. 
 
 > *number* `TYPE` — The type of bonus. Accepts numbers corresponding to the bonus types listed below.
 
