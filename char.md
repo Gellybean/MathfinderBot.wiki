@@ -6,3 +6,5 @@ If you want to utilize the more advanced features of MF-Bot, creating a new /cha
 
 A character is essentially a collection of variables you can (mostly) modify to suite your own needs. A new char comes with a set a pre-defined values. You can change these values manually, but ideally you can use character sheet exports from programs like Pathbuilder.
 
+![Screenshot 2024-03-05 222533](https://github.com/Gellybean/MathfinderBot/assets/10622391/26ba2a22-9d6f-47ac-8cfe-ad04d57eda89)
+
