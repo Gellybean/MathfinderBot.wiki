@@ -45,11 +45,11 @@ Strings are text values. You assign strings by encapsulating a message in double
    
 > ### Bonus
 
-Syntax: `$NAME:BONUS_TYPE:VALUE`
+Syntax: `$NAME:TYPE:VALUE`
 
 > `NAME` [*required*] — Given name of bonus. This can be any valid variable name. 
 
-> *number* `BONUS_TYPE` — Accepts numbers corresponding to the bonus types listed below.
+> *number* `TYPE` — The type of bonus. Accepts numbers corresponding to the bonus types listed below.
 
 > *number* `VALUE` — Bonus amount.
 
