@@ -33,7 +33,7 @@ Setting your Strength modifier directly is fine for simplicity—it gets to the 
 
 - `STR_MOD = mod(STR_SCORE)`
 
-mod() is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions). 
+`mod()` is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions). 
 
 
 
