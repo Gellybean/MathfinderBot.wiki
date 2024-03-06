@@ -47,9 +47,10 @@ Okay. That's pretty dang accurate now.
 
 A value like `ATK_BONUS` is a good way to utilize bonuses. Let's say you get a +1 weapon.
 
-`ATK_BONUS += $WEAPON:ENHANCEMENT:1`
+- Add `ATK_BONUS += $WEAPON:ENHANCEMENT:1`
+- Remove `ATK_BONUS -= $WEAPON`
 
-This gives you a *+1 enhancement bonus* to your ATK_BONUS stat
+This gives you a *+1 enhancement bonus* to your ATK_BONUS stat.
 
 
 
