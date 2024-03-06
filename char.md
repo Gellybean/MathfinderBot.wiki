@@ -1,5 +1,4 @@
 **HOLD UP** 
-
 You don't actually need to create a new character to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need (if at all). Any values you assign will be saved like any character sheet.
 
 However, if you want to manage an entire character sheet, creating a new character is a good start. 
