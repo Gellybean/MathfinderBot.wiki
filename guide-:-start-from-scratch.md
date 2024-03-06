@@ -31,9 +31,13 @@ Setting your Strength modifier directly is fine for simplicity—it gets to the 
 
 - ```STR_MOD = `mod(STR_SCORE)` ```
 
-`mod()` is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions). 
+`mod()` is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions).
 
+We now have a reasonable basis for calculating an attack bonus. `STR_MOD` and `BAB` (from the previous example) is good, but we're still lacking a way to track any other bonuses that can get applied to attacks, such as those that come from feats, weapon enchantments, debuffs, bards, etc. We can create a stat that can hold any additional modifiers.
 
+`ATK_BONUS = 0` 
+
+Now we can do something like ```ATK_STR =`STR_MOD + BAB + ATK_BONUS` ``` to get our attack bonus when using Strength-based weapons.
 
 
 
