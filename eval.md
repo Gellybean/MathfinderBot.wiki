@@ -49,7 +49,7 @@ Syntax: `$NAME:BONUS_TYPE:VALUE`
 
 > `NAME` [*required*] — Given name of bonus. This can be any valid variable name. 
 
-> *number* `BONUS_TYPE` — valid return values are -1 to 21.
+> *number* `BONUS_TYPE` — accepts numbers corresponding to the bonus types listed below.
 
 > *number* `VALUE` — Bonus amount.
 
