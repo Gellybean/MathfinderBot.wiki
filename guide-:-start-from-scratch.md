@@ -18,7 +18,7 @@ Maybe that's too much. You could instead just create a value that stores your ov
 
 Why use vars at all, when you could just /eval `1d20+4`?
 
-A sufficiently-complex character sheet can contain many layers of evaluation, but more often than not, you just need to track a few numbers and roll some dice.  
+A sufficiently-complex character sheet can contain many layers of evaluation, but more often than not, you just need to track a few numbers and add them to dice rolls. Keep it simple. 
 
 
 
