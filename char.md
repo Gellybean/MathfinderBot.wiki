@@ -1,8 +1,8 @@
-**HOLD UP** — You don't actually need to create a new character to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need. It will be saved like any other character.
+**HOLD UP** — You don't actually need to create a new character to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need (if at all). Any values you assign will be saved like any character sheet.
+
+However, if you want to manage an entire character sheet, creating a new character is a good start. 
 
 # /char
-
-If you want to manage an entire character sheet, creating a new character is a good start. 
 
 ![Screenshot 2024-03-05 222436](https://github.com/Gellybean/MathfinderBot/assets/10622391/aa91d659-f72a-4506-ac9c-39ed4d4838c4)
 
