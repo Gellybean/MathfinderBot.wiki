@@ -54,11 +54,11 @@ This gives you a *+1 enhancement bonus* to your ATK_BONUS stat. You could instea
 
 Bonuses help with tricky values specifically. For instance, calculating CMD. This is how it's worded:
 
-```CMD = 10 + Base attack bonus + Strength modifier + Dexterity modifier + special size modifier + miscellaneous modifiers```
+> CMD = 10 + Base attack bonus + Strength modifier + Dexterity modifier + special size modifier + miscellaneous modifiers
 
 with the added caveat:
 
-```A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature's AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.```
+> A creature can also add any circumstance, deflection, dodge, insight, luck, morale, profane, and sacred bonuses to AC to its CMD. Any penalties to a creature's AC also apply to its CMD. A flat-footed creature does not add its Dexterity bonus to its CMD.```
 
 This is not exactly trivial when dealing with all the bonuses.
 
