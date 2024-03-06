@@ -4,7 +4,7 @@
 
 The main purpose of a character sheet is to store values and expressions so you can reference them later. These are your Variables.
 
-You could create an entire set of vars that keep track of every possible stat your character sheet might contain, but why do that when all you want to do is create a few expressions that roll attacks and damage? The complexity of your variables should be preferential toward your purpose.
+You could create an entire set of vars that keep track of every possible stat your character sheet might contain, but why do that when all you want to do is create a few expressions that roll attacks and damage? The complexity of your variables should be preferential to your purpose.
 
 ### As an Example
 
