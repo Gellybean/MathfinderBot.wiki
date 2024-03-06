@@ -12,3 +12,7 @@ You could create a stat for your Strength modifier (`STRMOD = 3`), a Base Attack
 
 Maybe that's too much. You could instead just create a value that stores your overall attack bonus (`ATKBON = 4`) and go from there (``` ATK =`1d20 + ATKBON` ```).
 
+**OR**
+
+Why use vars at all, when you could just /eval `1d20+4`
+
