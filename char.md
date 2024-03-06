@@ -15,5 +15,7 @@ Using the Pathbuilder example, you can update your currently active character li
 
 # Set
 
+![Screenshot 2024-03-06 094617](https://github.com/Gellybean/MathfinderBot/assets/10622391/976d232a-d961-4905-9917-af538663c826)
+
 When you create a new character, it will automatically be set as your active character. If this changes, you can simply use the /char `Set` action to select them by either name or index number (you only need to fill in the 'character' field). You can use the `List` action to view your saved characters.
 
