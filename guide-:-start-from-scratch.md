@@ -8,7 +8,7 @@ You could create an entire set of vars that keep track of every possible stat yo
 
 ### As an Example
 
-You could create a stat for your Strength modifier (`STRMOD = 3`), a Base Attack Bonus (`BAB = 1`), and then create an expression that adds those two values together to get your Attack bonus (``` ATKBON = `STRMOD + BAB` ```). Finally you could create an Attack that adds 1d20 to the roll (``` ATK = `1d20 + ATKBON` ```).
+You could create a stat for your Strength modifier (`STRMOD = 3`), a Base Attack Bonus (`BAB = 1`), and then create an expression that adds those two values together to get your Attack bonus (``` ATKMOD = `STRMOD + BAB` ```). Finally you could create an Attack that adds 1d20 to the roll (``` ATK = `1d20 + ATKMOD` ```).
 
 **OR**
 
@@ -44,7 +44,15 @@ This is pretty good for getting an accurate total. You may wish to account for S
 - `STR_DAMAGE = 0`
 - ```ATK_STR = `STR + BAB + ATK_BONUS + mod(STR_DAMAGE)` ```
 
+Okay. That's pretty dang accurate now.
 
+## Bonuses
+
+A value like `ATK_BONUS` is a good way to utilize bonuses. Let's say you get a +1 weapon.
+
+`ATK_BONUS += $WEAPON:ENHANCEMENT:1`
+
+This gives you a *+1 enhancement bonus* to your ATK_BONUS stat
 
 
 
