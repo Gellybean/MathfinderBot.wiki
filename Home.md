@@ -1,1 +1,1 @@
-Welcome to the MathfinderBot wiki!
+# Getting Started
