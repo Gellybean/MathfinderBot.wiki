@@ -1,4 +1,4 @@
-*This guide assumes you want to utilize value tracking in some form, but find the standard (Pathfinder) sheet either too complicated, or not complicated enough.*
+*This guide assumes you want to utilize value tracking in some form, but find the standard (Pathfinder) sheet unnecessarily complicated, or not complicated enough.*
 
 # Starting from Scratch
 
