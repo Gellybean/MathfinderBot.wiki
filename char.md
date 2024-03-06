@@ -1,3 +1,5 @@
+**PRO TIP** — You don't actually need to create a new char to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need. It will be saved like any other character.
+
 # Character
 
 If you want to utilize the more advanced features of MF-Bot, creating a new /char is a good start. 
@@ -10,7 +12,6 @@ Using the Pathbuilder example, you can update your currently active character li
 
 ![Screenshot 2024-03-05 222533](https://github.com/Gellybean/MathfinderBot/assets/10622391/26ba2a22-9d6f-47ac-8cfe-ad04d57eda89)
 
-**PRO TIP** — You don't actually need to create a new char to start using the bot. If you start using /eval without an active character, it will default to an empty `$GLOBAL` character sheet; think of it as a scratch-pad. In fact, that may be all you need. It will be saved like any other character.
 
 
 # Set
