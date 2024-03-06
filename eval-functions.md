@@ -2,14 +2,26 @@
 
 Mathfinder comes with a number of built-in functions:
 
-abs(number) — Sets number to its absolute value
+> abs(number)
 
-clamp(number, min, max) — clamps a value to min and max
+Sets number to its absolute value
 
-max(number, number) — Gets the highest of two numbers
+> clamp(number, min, max)
 
-min(number, number) — Gets the lowest of two numbers
+clamps a value to min and max
 
-mod(number) — Gets the modifier of an attribute
+> max(number, number)
 
-rand(number, number) — Generates a random number between two values
+Gets the highest of two numbers
+
+> min(number, number)
+
+Gets the lowest of two numbers
+
+> mod(number)
+
+Gets the modifier of an attribute
+
+> rand(number, number)
+
+Generates a random number between two values
