@@ -25,19 +25,24 @@ A character sheet can contain many layers of evaluation, but more often than not
 
 *At this point, you're probably better off importing a character from a character-builder like Pathbuilder or PCGen. Or at the very least, using the built-in character sheet from using /char with the `New` action. If you're looking for something more complex than that—this is a good start.*
 
-Setting your Strength modifier directly is fine for simplicity—it gets to the important number. However, you could calculate your STR_MOD using a STR_SCORE.
+Setting your Strength modifier directly is fine for simplicity—it gets to the important number. However, you could calculate your Strength modifier using a STR_SCORE.
 
 - `STR_SCORE = 17`
 
-- ```STR_MOD = `mod(STR_SCORE)` ```
+- ```STR = `mod(STR_SCORE)` ```
 
 `mod()` is a special built-in function that can derive this modifier for you (integer math is weird). Check these out [here](https://github.com/Gellybean/MathfinderBot/wiki/eval-functions).
 
-We now have a reasonable basis for calculating an attack bonus. `STR_MOD` and `BAB` (from the previous example) is good, but we're still lacking a way to track any other bonuses that can get applied to attacks, such as those that come from feats, weapon enchantments, debuffs, bards, etc. We can create a stat that can hold any additional modifiers.
+We now have a reasonable basis for calculating an attack bonus. `STR` and `BAB` (from the previous example) is good, but we're still lacking a way to track any other bonuses that can get applied to attacks, such as those that come from feats, weapon enchantments, debuffs, bards, etc. We can create a stat that can hold any additional modifiers.
 
 `ATK_BONUS = 0` 
 
-Now we can do something like ```ATK_STR =`STR_MOD + BAB + ATK_BONUS` ``` to get our attack bonus when using Strength-based weapons.
+Now we can do something like ```ATK_STR =`STR_MOD + BAB + ATK_BONUS` ``` to get our attack bonus when using Strength-based weapons. 
+
+This is pretty good for getting an accurate total. You may wish to account for Strength damage as well.
+
+- `STR_DAMAGE = 0`
+- ```ATK_STR = `STR + BAB + ATK_BONUS + mod(STR_DAMAGE)` ```
 
 
 
