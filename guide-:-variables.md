@@ -74,7 +74,13 @@ Higher level characters tend to attack multiple times in a single round; how do 
 
 You could use Arrays:
 
-```MULTI_ATK = { `&ATK_STR`, `&ATK_STR` }``` [ **NOTE** — & is shorthand for `1d20+` ]
+```MULTI_ATK = { `1d20 + ATK_STR`, `1d20 + ATK_STR` }```
+
+Now, when you call `MULTI_ATK`, it will evaluate each expression and return the values separately... But wait. There's more.
+
+`MULTI_ATK + 5`
+
+What does this do? Well, it adds 5 to each value inside of the array.
 
 
 
