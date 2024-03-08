@@ -86,9 +86,14 @@ Let's say you get some mid-combat bonuses to your attack: How do you apply this 
 
 `MULTI_ATK + 2`
 
-This adds 2 to each value inside of the array. This makes it so you don't need to modify variables every time you gain an (often fleeting) bonus to attack, damage, etc.
+This adds 2 to each value inside of the array. As you can see, you don't need to modify variables every time you gain an (often fleeting) bonus to attack, damage, etc.
 
-Let's setup an array that can 
+Let's setup a more game-accurate iterative attack for our character. We will use the `&` prefix, which is shorthand for `1d20+`
+
+``` F_ATK = `{ `&ATK_STR`, `&ATK_STR - 5`, `&ATK_STR - 10`  }` ```
+
+This rolls a single attack at your highest bonus, a second at a -5, a third at -10.  
+
 
 
 
