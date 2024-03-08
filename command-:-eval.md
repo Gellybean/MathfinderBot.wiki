@@ -45,7 +45,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 **String Interpolation** — Strings have the added feature of dynamic substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
 
-There are more types than the ones listed here. Check out this wiki's `data` entries for more info.
+*There are more types than the ones listed here. Check out this wiki's `data` entries for more info.*
 
 
 
