@@ -80,9 +80,9 @@ You could use an Array, which are a collection of values. They are declared and 
 
 ```MULTI_ATK = { `1d20 + ATK_STR`, `1d20 + ATK_STR` }```
 
-Now, when you call `MULTI_ATK`, it will evaluate each expression and return the values separately. This is useful, but we can do more.
+Now, when you call `MULTI_ATK`, it will evaluate each expression and return the values separately.
 
-Let's say you get some mid-combat bonuses to your attack: How do you apply this without adjusting your ATK_BONUS?
+Using a likely scenario, let's say you get some mid-combat bonuses to your attack: How do you apply this without adjusting your ATK_BONUS?
 
 `MULTI_ATK + 2`
 
