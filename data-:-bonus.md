@@ -16,6 +16,8 @@ Bonuses allow you to create separately-tracked modifiers that you can apply and 
 
 The `NAME` portion of a bonus can be used to remove them from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `AC_BONUS -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
 
+### Bonus Types
+
 Bonus types can be called by their name or associated number. They are as follows:
 
 <sub>EMPTY = -1</sub>            
