@@ -29,7 +29,7 @@ Dice are for generating random numbers through simulated dice rolls. To "roll" t
 
 > `BONUS = $CATS_GRACE:ENHANCEMENT:4`
 
-Variable assignment can be used for tracking numbers, storing expressions, and keeping general information. These data types are as follows: 
+Variable assignment can be used for tracking numbers, storing expressions, and keeping general information.
 
 > ### Stat 
 
@@ -45,7 +45,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 **String Interpolation** — Strings have the added feature of dynamic substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
    
-
+There are more types than the ones listed here. Check out the different `data` on this wiki.
 
 
 
