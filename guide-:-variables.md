@@ -66,7 +66,7 @@ Here is how a standard character sheet handles this evaluation:
 
 ```CMD = `10 + BAB + D_STR + D_DEX + CMD_BONUS + ((AC_BONUS $? CIRCUMSTANCE) + (AC_BONUS $? DEFLECTION) + (AC_BONUS $? DODGE) + (AC_BONUS $? INSIGHT) + (AC_BONUS $? LUCK) + (AC_BONUS $? MORALE) + (AC_BONUS $? PROFANE) + (AC_BONUS $? SACRED)) - SIZE_MOD` ```
 
-This is insane, but more importantly, it is accurate. Bonuses are useful for minimizing the amount of variables you need to represent a running total of one or many values added together.
+This looks insane, but more importantly, it is accurate. Bonuses are useful for minimizing the amount of variables you need to represent a running total of one or many values added together.
 
 ### Arrays
 
