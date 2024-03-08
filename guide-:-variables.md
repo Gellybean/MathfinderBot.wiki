@@ -68,13 +68,15 @@ Here is how a standard character sheet handles this evaluation:
 
 This looks insane, but more importantly, it is accurate. Bonuses are useful for minimizing the amount of variables you need to represent a running total of one or many values added together.
 
-### Arrays
+## Into the Woods
 
-*We're moving into concepts that go beyond (but can be highly supplemented by) the default character sheet.*
+*The previous examples are covered by the default (Pathfinder) character sheet. These concepts move beyond the standard supplementation, but will work well with them.*
+
+### Arrays
 
 Higher level characters tend to attack multiple times in a single round; how do we solve this? We could simply create an expression for every attack and call them one at a time. That's fine, but what if you want to simply full-attack one creature—wouldn't it be better to roll all your attacks at once?
 
-You could use Arrays, which are a collection of values. They are declared and assigned like so:
+You could use an Array, which are a collection of values. They are declared and assigned like so:
 
 ```MULTI_ATK = { `1d20 + ATK_STR`, `1d20 + ATK_STR` }```
 
@@ -85,6 +87,8 @@ Let's say you get some mid-combat bonuses to your attack: How do you apply this 
 `MULTI_ATK + 2`
 
 This adds 2 to each value inside of the array. This makes it so you don't need to modify variables every time you gain an (often fleeting) bonus to attack, damage, etc.
+
+Let's setup an array that can 
 
 
 
