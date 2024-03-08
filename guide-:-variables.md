@@ -68,6 +68,15 @@ Here is how a standard character sheet handles this evaluation:
 
 This is insane, but more importantly, it is accurate. Bonuses are useful for minimizing the amount of variables you need to represent a running total of one or many values added together.
 
+### Arrays
+
+Higher level characters tend to attack multiple times in a single round; how do we solve this? We could simply create an expression for every attack and call them one at a time. That's a reasonable basis, but what if you want to simply full-attack one creature—wouldn't it be better to roll all your attacks at once?
+
+You could use Arrays:
+
+```MULTI_ATK = { `&ATK_STR`, `&ATK_STR` }``` [ **NOTE** — & is shorthand for `1d20+` ]
+
+
 
 
 
