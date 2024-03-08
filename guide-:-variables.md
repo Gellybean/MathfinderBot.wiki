@@ -76,11 +76,13 @@ You could use Arrays:
 
 ```MULTI_ATK = { `1d20 + ATK_STR`, `1d20 + ATK_STR` }```
 
-Now, when you call `MULTI_ATK`, it will evaluate each expression and return the values separately... But wait. There's more.
+Now, when you call `MULTI_ATK`, it will evaluate each expression and return the values separately. This is useful, but we can do more.
 
-`MULTI_ATK + 5`
+Let's say you get some mid-combat bonuses to your attack: How do you apply this without adjusting your ATK_BONUS?
 
-What does this do? Well, it adds 5 to each value inside of the array.
+`MULTI_ATK + 2`
+
+What does this do? Well, it adds 2 to each value inside of the array. You don't need to modify variables every time you gain a (fleeting) bonus to attacks, damage, etc. 
 
 
 
