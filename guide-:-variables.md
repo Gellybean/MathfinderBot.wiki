@@ -98,7 +98,7 @@ If you want to break up your attacks, you can access the individual expressions 
 
 `F_ATK[0]`
 
-This represents the first member of the array, `&ATK_STR`.
+This represents the first member of the array, `&ATK_STR`. The second member would be accessed by `F_ATK[1]` and so on. 
 
  
   
