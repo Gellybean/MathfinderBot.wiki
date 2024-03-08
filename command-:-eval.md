@@ -27,8 +27,6 @@ Dice are for generating random numbers through simulated dice rolls. To "roll" t
 
 > `STRING = "Hello There"`
 
-> `BONUS = $CATS_GRACE:ENHANCEMENT:4`
-
 Variable assignment can be used for tracking numbers, storing expressions, and keeping general information.
 
 > ### Stat 
