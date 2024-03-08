@@ -44,8 +44,8 @@ Expressions are stored evaluations. They are represented by an expression surrou
 Strings are text values. You assign strings by encapsulating a message in double quotation marks `"`.  `"This is a string"`
 
 **String Interpolation** — Strings have the added feature of dynamic substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
-   
-There are more types than the ones listed here. Check out the different `data` on this wiki.
+
+There are more `data` types than the ones listed here. Check out this wiki's sidebar for more information.
 
 
 
