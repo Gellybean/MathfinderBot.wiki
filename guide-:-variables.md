@@ -92,7 +92,16 @@ Let's setup a more game-accurate iterative attack for our character. We will use
 
 ``` F_ATK = { `&ATK_STR`, `&ATK_STR - 5`, `&ATK_STR - 10`  } ```
 
-This rolls a single attack at your highest bonus, a second at a -5, a third at -10.  
+This rolls a single attack at your highest bonus, a second at a -5, a third at -10. It's a lot, but once you have it the way you want it, you just call `F_ATK`
+
+If you want to break up your attacks, you can access the individual expressions of an array by using index accessors:
+
+`F_ATK[0]`
+
+This represents the first member of the array, `&ATK_STR`.
+
+ 
+  
 
 
 
