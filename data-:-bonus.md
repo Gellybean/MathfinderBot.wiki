@@ -2,11 +2,15 @@
 
 Syntax: `$NAME:TYPE:VALUE`
 
+Usage:
+
 > `NAME` [*required*] — Given name of bonus. This value can be any valid variable name. 
 
 > *number* `TYPE` — The type of bonus. Accepts numbers corresponding to the bonus types listed below.
 
 > *number* `VALUE` — Bonus amount.
+
+## Notes
 
 Bonuses allow you to create separately-tracked modifiers that you can apply and remove from Stat values. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
