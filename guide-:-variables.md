@@ -82,7 +82,7 @@ Let's say you get some mid-combat bonuses to your attack: How do you apply this 
 
 `MULTI_ATK + 2`
 
-What does this do? Well, it adds 2 to each value inside of the array. You don't need to modify variables every time you gain a (fleeting) bonus to attacks, damage, etc. 
+What does this do? Well, it adds 2 to each value inside of the array. This makes it so you don't need to modify variables every time you gain an (often fleeting) bonus to attack, damage, etc.
 
 
 
