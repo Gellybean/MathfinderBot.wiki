@@ -7,7 +7,7 @@
 
 - Sets number to its absolute value.
 
-## *clamp(x, min, max)*
+## *clamp(number, min, max)*
 
 - Clamps a value between min and max
 
