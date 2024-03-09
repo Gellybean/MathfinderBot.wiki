@@ -28,10 +28,10 @@ Gets the modifier of an attribute
 
 Generates a random number between two values
 
-## *upper*(string)*
+## *upper(string)*
 
 Set's all characters in a string to upper-case
 
-## *lower*(string)*
+## *lower(string)*
 
 Set's all characters in a string to lower-case
