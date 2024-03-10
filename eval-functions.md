@@ -7,27 +7,27 @@
 
 Sets number to its absolute value.
 
-`abs(-10)` = `10`
+- `abs(-10)` = `10`
 
 ## *clamp(number, min, max)*
 
 Clamps a value between min and max
 
-`clamp(10, 5, 7)` = `7`
+- `clamp(10, 5, 7)` = `7`
 
-`clamp(10, 12, 15)` = `12`
+- `clamp(10, 12, 15)` = `12`
 
 ## *max(number, number)*
 
 Gets the highest of two numbers
 
-`max(10, 5)` = `10`
+- `max(10, 5)` = `10`
 
 ## *min(number, number)*
 
 Gets the lowest of two numbers
 
-`min(10, 5)` = `5`
+- `min(10, 5)` = `5`
 
 ## *mod(number)*
 
