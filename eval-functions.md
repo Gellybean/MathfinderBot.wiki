@@ -7,7 +7,7 @@
 
 - Sets number to its absolute value.
 
-`abs(-10)` = 10`
+`abs(-10)` = `10`
 
 ## *clamp(number, min, max)*
 
