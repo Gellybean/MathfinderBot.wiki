@@ -21,7 +21,11 @@
 
 - Gets the highest of two numbers
 
+`max(10, 5)` = `10`
+
 ## *min(number, number)*
+
+`min(10, 5)` = `5`
 
 - Gets the lowest of two numbers
 
