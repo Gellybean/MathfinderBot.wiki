@@ -5,13 +5,13 @@
 
 ## *abs(number)*
 
-- Sets number to its absolute value.
+Sets number to its absolute value.
 
 `abs(-10)` = `10`
 
 ## *clamp(number, min, max)*
 
-- Clamps a value between min and max
+Clamps a value between min and max
 
 `clamp(10, 5, 7)` = `7`
 
@@ -19,28 +19,28 @@
 
 ## *max(number, number)*
 
-- Gets the highest of two numbers
+Gets the highest of two numbers
 
 `max(10, 5)` = `10`
 
 ## *min(number, number)*
 
-- Gets the lowest of two numbers
+Gets the lowest of two numbers
 
 `min(10, 5)` = `5`
 
 ## *mod(number)*
 
-- Gets the modifier of an attribute
+Gets the modifier of an attribute
 
 ## *rand(number, number)*
 
-- Generates a random number between two values
+Generates a random number between two values
 
 ## *upper(string)*
 
-- Sets all characters in a string to upper-case
+Sets all characters in a string to upper-case
 
 ## *lower(string)*
 
-- Sets all characters in a string to lower-case
+Sets all characters in a string to lower-case
