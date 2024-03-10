@@ -33,6 +33,9 @@ Gets the lowest of two numbers
 
 Gets the modifier of an attribute
 
+- `mod(16)` = `3`
+- `mod(20)` = `5`
+
 ## *rand(number, number)*
 
 Generates a random number between two values
@@ -41,6 +44,10 @@ Generates a random number between two values
 
 Sets all characters in a string to upper-case
 
+- `upper("hello there")` = `HELLO THERE`
+
 ## *lower(string)*
 
 Sets all characters in a string to lower-case
+
+- `lower("HELLO THERE")` = `hello there`
