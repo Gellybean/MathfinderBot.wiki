@@ -1,3 +1,3 @@
 # Array
 
-Syntax:
+Syntax: `{ value, value, ... }`
