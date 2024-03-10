@@ -25,9 +25,9 @@
 
 ## *min(number, number)*
 
-`min(10, 5)` = `5`
-
 - Gets the lowest of two numbers
+
+`min(10, 5)` = `5`
 
 ## *mod(number)*
 
