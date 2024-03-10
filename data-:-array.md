@@ -12,4 +12,4 @@ Values within an array can be called and referenced individually through the val
 
 Arrays can be modified by addition, multiplication, etc. 
 
-`{ 1, 5, 10 } + 5` would evaluate to `{ 6, 10, 15 }`
+`{ 1, 5, 10 } + 5` evaluates to `{ 6, 10, 15 }`
