@@ -13,6 +13,10 @@
 
 - Clamps a value between min and max
 
+`clamp(10, 5, 7)` = `7`
+
+`clamp(10, 12, 15)` = `12`
+
 ## *max(number, number)*
 
 - Gets the highest of two numbers
