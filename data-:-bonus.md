@@ -1,5 +1,3 @@
-> # Bonus
-
 Syntax: `$NAME:TYPE:VALUE`
 
 Usage:
@@ -10,7 +8,7 @@ Usage:
 
 > *number* `VALUE` — Bonus amount.
 
-## Notes
+# Notes
 
 Bonuses allow you to create separately-tracked modifiers that you can apply and remove from Stat values. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
