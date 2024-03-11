@@ -17,6 +17,12 @@ Clamps a value between min and max
 
 - `clamp(10, 12, 15)` = `12`
 
+## *lower(string)*
+
+Sets all characters in a string to lower-case
+
+- `lower("HELLO THERE")` = `hello there`
+
 ## *max(number, number)*
 
 Gets the highest of two numbers
@@ -40,14 +46,13 @@ Gets the modifier of an attribute
 
 Generates a random number between two values
 
+## *shuffle(array)*
+
+Returns a randomized copy of a given array
+
 ## *upper(string)*
 
 Sets all characters in a string to upper-case
 
 - `upper("hello there")` = `HELLO THERE`
 
-## *lower(string)*
-
-Sets all characters in a string to lower-case
-
-- `lower("HELLO THERE")` = `hello there`
