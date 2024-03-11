@@ -10,7 +10,7 @@ Usage:
 
 # Notes
 
-Bonuses allow you to create separately-tracked modifiers that you can apply and remove from Stat values. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could type `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
+Bonuses allow you to create separately-tracked modifiers that you can apply and remove from Stat values. If you wanted to add a *+4 enhancement bonus* to your Charisma score, you could /eval `CHA_SCORE += $EAGLES:ENHANCEMENT:4`
 
 The `NAME` portion of a bonus can be used to remove them from 1 or multiple stats at a time. For instance, you could remove a bonus named HASTE from a single stat by typing `AC_BONUS -= $HASTE` If you wanted to remove it from all stats, you could type `-$HASTE`
 
