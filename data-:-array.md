@@ -13,4 +13,4 @@ Arrays can be modified by addition, multiplication, etc.
 
 `{ 1, 5, 10 } + 5` = `{ 6, 10, 15 }`
 
-`{1, 5, 10 } * 5 = `{5, 25, 50}`
+`{1, 5, 10 }` * 5 = `{5, 25, 50}`
