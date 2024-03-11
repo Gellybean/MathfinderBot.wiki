@@ -9,9 +9,9 @@ Values within an array can be called and referenced individually through the val
 
 For an array:
 
-`ARRAY = { 0, 1, 2 }` 
+`ARRAY = { 0, 5, 10 }` 
 
-It's first value "0" can be accessed by `ARRAY[0]`, it's second value (1) by `ARRAY[1]`, and so on.
+It's first value "0" can be accessed by `ARRAY[0]`, it's second value (5) by `ARRAY[1]`, and so on.
 
 ### Operators
 
