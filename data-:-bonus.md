@@ -16,7 +16,7 @@ The `NAME` portion of a bonus can be used to remove them from 1 or multiple stat
 
 `AC_BONUS -= $HASTE` 
 
-If you wanted to remove any bonus named "HASTE" from every stat on your character sheet, you could do 
+If you wanted to remove ALL bonuses named "HASTE" from every stat on your character sheet:
 
 `-$HASTE`
 
