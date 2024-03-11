@@ -94,7 +94,7 @@ Let's build upon the previous example and make an iterative attack for our chara
 
 This rolls a single attack at your highest bonus, a second at a -5, a third at -10.
 
-Arrays have another benefit: If you want to break up your attacks, you can access the individual expressions of an array by using index accessors:
+If you want to break up your attacks, you can access the individual expressions of an array by using index accessors:
 
 `F_ATK[0]`
 
