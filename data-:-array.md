@@ -5,7 +5,7 @@ Syntax: `{ value, value, ... }`
 An Array is a collection of values. When an Array is called, its values are evaluated before returning. For example, a stored expression of ``` `1d20` ``` will first "roll" before displaying its value.
 
 ### Index
-Values within an array can be called and referenced individually through the value's index, starting at 0. For an array `ARRAY = { 0, 1, 2 }`, it's `0` value can be accessed by `ARRAY[0]`, it's `1` value by `ARRAY[1]`, and so on.
+Values within an array can be called and referenced individually through the value's index, starting at 0. For an array `ARRAY = { 0, 1, 2 }`, it's first value `0` can be accessed by `ARRAY[0]`, it's second value `1` by `ARRAY[1]`, and so on.
 
 ### Operators
 
