@@ -1,6 +1,4 @@
-# Functions
-
-
+These built-in functions that anyone can call and include in expressions.
 
 
 ## *abs(number)*
