@@ -4,7 +4,7 @@ Syntax:
 
 # Notes
 
-Functions differ from expression chains (`1d20;1d20;1d20`) in a couple key ways:
+Functions differ from expression chains (`1d20;1d20;1d20`) in a few key ways:
 
 
 - **Parameters** — Functions can have a number of parameters associated with it's execution. This is useful for creating re-usable scripts that can take various inputs.
