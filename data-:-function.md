@@ -1,6 +1,6 @@
 Syntax:
 - Definition: `-> (parameter1, parameter2, ...) { statement }`
-- Call: `VAR(parameter1, parameter2, ...)`
+- Call: `FUNCTION_NAME(parameter1, parameter2, ...)`
 
 # Notes
 
