@@ -4,6 +4,8 @@ The main purpose of a character sheet is to store values and expressions so you 
 
 You could create an entire set of vars that keep track of every possible stat your character sheet might contain, but why do that when all you want to do is create a few expressions that roll attacks and damage? Any complexity should be preferential to your purpose.
 
+This guide will use the creation of stats and expressions for a character to explain the use of variables, and why they might be useful. The examples will increase in complexity as it goes.
+
 ### __As an Example__
 
 You could create a stat for your Strength modifier (`STRMOD = 3`), a Base Attack Bonus (`BAB = 1`), and then create an expression that adds those two values together to get your Attack bonus (``` ATKMOD = `STRMOD + BAB` ```). Finally you could create an Attack that adds 1d20 to the roll (``` ATK = `1d20 + ATKMOD` ```).
