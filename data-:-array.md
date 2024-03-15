@@ -32,7 +32,7 @@ Arrays can be modified by addition, multiplication, equality operators, etc.
 - `{ 1, 5, 10 } + 5` = `[ 6, 10, 15 ]`
 - `{ 1, 5, 10 } * 5` = `[ 5, 25, 50 ]`
 
-##
+###
 
 - `{ 1, 5, 10 } > 5` = `[True. False, False]`
 - `{ 1, 5, 10 } > 5 ? "HIT":"MISS"` = `[HIT, MISS, MISS]`
