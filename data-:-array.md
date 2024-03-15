@@ -4,18 +4,32 @@ Syntax: `{ value, value, ... }`
 
 An Array is a collection of values. When an Array is called, its values are evaluated before returning. For example, a stored expression of ``` `1d20` ``` will first "roll" before displaying its value.
 
-### Index
+## Index
 Values within an array can be called and referenced individually through the value's index, starting at 0. 
 
 For an array:
 
 `ARRAY = { 0, 5, 10 }` 
 
-### Indexes
+## Indexes
 
 It's first value (0) can be accessed by `ARRAY[0]`, it's second value (5) by `ARRAY[1]`, and so on.
 
-### Operators
+### Ranges
+
+You can access a range of indexes using a Range value such as:
+
+- `ARRAY[0..3]`
+
+This will get you indexes 0 through 3 of a given array. You can also reverse the ranges to go *backwards* through an array, thus returning the values in reverse...
+
+- `ARRAY[3..0]`
+
+You can also use negative numbers in arrays, such as: `ARRAY[-1]` This indicates `ARRAY LENGTH - 1`. This is useful because it lets you start from the final index of an array, which might be otherwise unknown. 
+
+- `ARRAY[-1..0]` This will return a reversed-order array.
+
+## Operator Interactions
 
 Arrays can be modified by addition, multiplication, etc. 
 
@@ -23,5 +37,4 @@ Arrays can be modified by addition, multiplication, etc.
 
 `{ 1, 5, 10 } * 5` = `[ 5, 25, 50 ]`
 
-### Ranges
-
+`{ 1, 5, 10 } > 5` = `[True. False, False]`
