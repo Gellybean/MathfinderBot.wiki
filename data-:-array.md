@@ -17,9 +17,7 @@ It's first value (0) can be accessed by `ARRAY[0]`, it's second value (5) by `AR
 
 ### Ranges
 
-You can access a range of indexes using a Range value: `ARRAY[0..3]`
-
-This will get you indexes 0 through 3 of a given array. You can also reverse the ranges to go *backwards* through an array, thus returning the values in reverse...
+You can access a range of indexes using a Range value: `ARRAY[0..3]` This will get you indexes 0 through 3 of a given array. You can also reverse the ranges to go *backwards* through an array, thus returning the values in reverse...
 
 - `ARRAY[3..0]`
 
