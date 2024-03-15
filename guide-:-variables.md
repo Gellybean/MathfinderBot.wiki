@@ -80,7 +80,7 @@ This looks insane, but more importantly, it is accurate. Bonuses are useful for 
 
 You might attack multiple times in a single round; how do we streamline this? You could create an expression for every attack and call them one at a time. That's fine, but what if you want to simply full-attack one creature—wouldn't it be better to roll all your attacks at once?
 
-You could use an Array, which are a collection of values. They are declared and assigned like so:
+You could use an Array, which is a collection of values. They are declared and assigned like so:
 
 ```MULTI_ATK = { `1d20 + ATK_STR`, `1d20 + ATK_STR` }```
 
