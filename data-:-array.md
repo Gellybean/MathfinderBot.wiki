@@ -19,7 +19,7 @@ It's first value (0) can be accessed by `ARRAY[0]`, it's second value (5) by `AR
 
 You can access a range of indexes using a Range value: `ARRAY[0..3]` This will get you indexes 0 through 3 of a given array. You can also reverse the ranges to go *backwards* through an array, thus returning the values in reverse...
 
-- `ARRAY[3..0]`
+- `ARRAY[3..0]` This goes from index 3 to index 0, creating a new array of values in that order. 
 
 You can also use negative numbers in arrays, such as: `ARRAY[-1]` This indicates `ARRAY LENGTH - 1`. This is useful because it lets you start from the final index of an array, which might be otherwise unknown. 
 
