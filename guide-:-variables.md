@@ -27,8 +27,6 @@ A character sheet can contain many layers of evaluation, but more often than not
 
 ## Going Deeper
 
-*At this point, you're probably better off importing a character from a character-builder like Pathbuilder or PCGen. Or at the very least, using the built-in character sheet from using /char with the `New` action. If you're looking for something more complex than that—this is a good start.*
-
 Setting your Strength modifier directly is fine for simplicity—it gets to the important number. However, you could calculate your Strength modifier using a STR_SCORE.
 
 - `STR_SCORE = 17`
