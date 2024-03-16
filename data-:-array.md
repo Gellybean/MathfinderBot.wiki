@@ -37,7 +37,7 @@ Arrays can be modified by addition, multiplication, equality operators, etc.
 - `{ 1, 5, 10 } > 5` = `[True. False, False]`
 - `{ 1, 5, 10 } > 5 ? "HIT":"MISS"` = `[HIT, MISS, MISS]`
 
-### > Self #
+### > Self (`#`)
 
 The `#` symbol returns the existing value, which is useful when you only want *some* values in an array to change...
 
