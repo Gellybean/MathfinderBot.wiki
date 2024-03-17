@@ -7,9 +7,7 @@ An Array is a collection of values. When an Array is called, its values are eval
 ## Indexes
 Values within an array can be called and referenced individually through the value's index, starting at 0. 
 
-For the array:
-
-`ARRAY = { 0, 5, 10 }` 
+For the array: `ARRAY = { 0, 5, 10 }` 
 
 It's first value `0` can be accessed by `ARRAY[0]`, it's second value `5` by `ARRAY[1]`, and so on.
 
