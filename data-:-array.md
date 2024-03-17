@@ -27,7 +27,7 @@ You can also use negative numbers in arrays, such as: `ARRAY[-1]` This indicates
 
 > ### [.^]  
 
-Returns a single random element from an array
+- Returns a single random element from an array
 
 ## Operator Interactions
 
