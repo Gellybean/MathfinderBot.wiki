@@ -13,12 +13,12 @@ Usage:
 
 It's in the name. Mathfinder allows you to perform basic mathematical operations using addition, subtraction, multiply, and divide. Keep in mind, numbers in MF-Bot are integers only, so any operations applied to them return whole numbers only.
 
-For an in-depth look into the various operators of Mathfinder, check out the guide [here](https://github.com/Gellybean/MathfinderBot/wiki/guide-:-operators).
-
 
 ## Dice ( `d` `h` `l` `r` )
 
 Dice are for generating random numbers through simulated dice rolls. To "roll" two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the [h]ighest, you could do `2d20h1`. In order to keep the [l]owest, the expression would be `2d20l1` instead. If you wanted to roll 2d6 and [r]eroll any 1s that come up: `2d6r1`
+
+For an in-depth look into the various operators of Mathfinder, check out the guide [here](https://github.com/Gellybean/MathfinderBot/wiki/guide-:-operators).
 
 ## Assignment ( `=` )
 
@@ -44,7 +44,7 @@ Strings are text values. You assign strings by encapsulating a message in double
 
 **String Interpolation** — Strings have the added feature of dynamic substitution by encapsulating your expressions inside the string using `{ }` brackets. `"This string evaluates a stored {value}"`
 
-There are more data types than the ones listed here. Check out the `data` entries in this wiki for more information.
+Check out the `data` entries in this wiki more more information.
 
  
 
