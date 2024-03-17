@@ -66,6 +66,8 @@ You can filter specific values from an array using the Pull operator. Much like 
 
 A couple examples above use a function call to determine each value in an array. Variables that represent the current value `_` (if any) and iterator `i` are included in these calls for convenience. 
 
+**Note** — 
+
 > ### Append (`>>>`)
 
 Append lets you add value to the end or beginning of an array sequence.
@@ -76,7 +78,7 @@ Append lets you add value to the end or beginning of an array sequence.
 
 > ### Self (`#`)
 
-When used in a ternary statement involving an array, the `#` symbol can be used to return an existing value, which is useful when you only want *some* values in an array to change:
+When used in a ternary statement, the `#` symbol can be used to return an existing value from an array, which is useful when you only want *some* values in an array to change:
 
 - `{ 1, 5, 10 } <= 5 ? "MISS" : #` = `[ MISS, MISS, 10 ]`
 
