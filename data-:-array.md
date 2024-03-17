@@ -23,6 +23,10 @@ You can also use negative numbers in arrays, such as: `ARRAY[-1]` This indicates
 
 - `ARRAY[-1..0]` This will return a reversed-order array.
 
+### Special Indexes
+
+> [.^] — Returns a single random element from an array
+
 ## Operator Interactions
 
 Arrays can be modified by addition, multiplication, equality operators, etc. 
