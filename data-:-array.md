@@ -37,7 +37,7 @@ Arrays can be modified by addition, multiplication, equality operators, etc.
 - `{ 1, 5, 10 } > 5` = `[True, False, False]`
 - `{ 1, 5, 10 } > 5 ? "HIT":"MISS"` = `[HIT, MISS, MISS]`
 
-> ### Initialization
+### Initialization
 
 - `{} + 5` = `[ 0, 0, 0, 0, 0 ]`
 
