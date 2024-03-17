@@ -67,10 +67,19 @@ The above examples use a special function call to determine each value in an arr
 
 > ### Pull (`>>`)
 
-You can filter specific values from an array using the push operator. Much like Push, can use a single value or predicate function to determine which values are returned.
+You can filter specific values from an array using the Pull operator. Much like Push, can use a single value or function to determine which values are returned.
 
 - `{ 1, 5, 10 } >> 10` = `[ 10 ]`
 - `{ 1, 5, 10 } >> -> { _ > 4 }` = `[ 5, 10 ]`
- 
+
+> ### Append (`>>>`)
+
+Append lets you add value to the end or beginning of an array sequence.
+
+- `{ 1, 5, 10 } >>> 5` = `[ 1, 5, 10, 5 ]`
+- `5 >>> { 1, 5, 10 }` = `[ 5, 1, 5, 10 ]`
+- `{ 1, 5, 10 } >>> { 1, 2, 3 }` = `[ 1, 5, 10, 1, 2, 3 ]`
+
+
 
 
