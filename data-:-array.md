@@ -66,7 +66,9 @@ You can filter specific values from an array using the Pull operator. Much like 
 
 A couple examples above use a function call to determine each value in an array. Variables that represent the current value `_` (if any) and iterator `i` are included in these calls for convenience. 
 
-**Note** — You can provide your own function to any operator that accepts one. Pushes and Pulls both require a function that takes 2 parameters, replacing `_` and `i` respectively.
+You can provide your own function to any operator that accepts one. Pushes and Pulls both require a function that takes 2 parameters, replacing `_` and `i` respectively.
+
+
 
 > ### Append (`>>>`)
 
