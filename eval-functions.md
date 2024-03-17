@@ -1,7 +1,7 @@
 These are the built-in functions that anyone can call and include in expressions.
 
 
-## *abs(number)*
+> ## *abs(number)*
 
 Sets number to its absolute value.
 
