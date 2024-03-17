@@ -3,6 +3,7 @@ Usage:
 
 > *string* `expr` — The given expression. (ex. `1+1` or `1d20`)
 
+![Screenshot 2024-03-17 193023](https://github.com/Gellybean/MathfinderBot/assets/10622391/5aba3800-08dd-4dc3-adda-fbdbf9ad5963)
 
 `/eval` is the core of MF-Bot. It evaluates any expression and returns a value, as well as any additional information such as dice roll summaries and errors.
 
