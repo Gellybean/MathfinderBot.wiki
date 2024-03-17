@@ -45,12 +45,12 @@ Adding a number to an empty array initializes the count. By default, all values 
 
 > ### Push (`<<`)
 
-You can "push" values to an array using this operator:
+You can assign values to an array using the Push operator:
 
 - `{ 1, 5, 10 } << 5` = `[ 5, 5, 5 ]`
 - `{} + 5 << 5` = `[ 5, 5, 5, 5, 5 ]`
 
-Pushing values like this can be useful for generating a group of dice rolls. For instance, `{} + 3 << 1d20` will create an array of 3 randomly generated numbers. However, When paired with a special predicate function, the `<<` operator can assign values more dynamically:
+Pushing single values can be useful for generating a group of dice rolls. For instance, `{} + 3 << 1d20` will create an array of 3 randomly generated numbers. However, When paired with a special predicate function, the `<<` operator can assign values more dynamically:
 
 - `{ 1, 5, 10, 15 } << -> { _ == 5 ? "FIVE" : _ }` = `[ 1, FIVE, 10, 15 ]`
 - `{} + 5 << -> { i }` = `[ 0, 1, 2, 3, 4 ]`
@@ -67,7 +67,6 @@ You can filter specific values from an array using the Pull operator. Much like 
 A couple examples above use a function call to determine each value in an array. Variables that represent the current value `_` (if any) and iterator `i` are included in these calls for convenience. 
 
 You can provide your own function to any operator that accepts one. Pushes and Pulls both require a function that takes 2 parameters, replacing `_` and `i` respectively.
-
 
 
 > ### Append (`>>>`)
