@@ -62,7 +62,7 @@ You can filter specific values from an array using the Pull operator. Much like 
 - `{ 1, 5, 10 } >> 10` = `[ 10 ]`
 - `{ 1, 5, 10 } >> -> { _ > 4 }` = `[ 5, 10 ]`
 
-> ### _ and i
+### _ and i
 
 The few examples above use a function call to determine each value in an array. Variables that represent the current value `_` (if any) and iterator `i` are included in these calls for convenience. 
 
