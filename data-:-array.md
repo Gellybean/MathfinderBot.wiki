@@ -68,7 +68,7 @@ The above examples use a special function to determine each value in an array. T
 You can filter specific values from an array using the push operator. Much like Push, can use a single value or predicate function to determine which values are returned.
 
 - `{ 1, 5, 10 } >> 10` = `[ 10 ]`
-- `{ 1, 5, 10 } >> -> { _ > 4 }` = `[ 5, 10]`
+- `{ 1, 5, 10 } >> -> { _ > 4 }` = `[ 5, 10 ]`
  
 
 
