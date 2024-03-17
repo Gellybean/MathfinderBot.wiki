@@ -61,7 +61,7 @@ Pushing values like this can be useful for generating a group of dice rolls. For
 - `{ 1, 5, 10, 15 } << -> { _ == 5 ? "FIVE" : _ }` = `[ 1, FIVE, 10, 15 ]`
 - `{} + 5 << -> { i }` = `[ 0, 1, 2, 3, 4 ]`
 
-### _ and i
+### "_" and "i"
 
 The above examples use a special function call to determine each value in an array. Variables that represent the current value `_` (if any) and iterator `i` are included in these calls. 
 
