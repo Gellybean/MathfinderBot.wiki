@@ -43,12 +43,6 @@ Arrays can be modified by addition, multiplication, equality operators, etc.
 
 Adding a number to an empty array initializes the count. By default, all values are set to 0.
 
-> ### Self (`#`)
-
-The `#` symbol returns the existing value, which is useful when you only want *some* values in an array to change...
-
-- `{ 1, 5, 10 } <= 5 ? "MISS" : #` = `[ MISS, MISS, 10 ]`
-
 > ### Push (`<<`)
 
 You can "push" values to an array using this operator:
@@ -79,6 +73,12 @@ Append lets you add value to the end or beginning of an array sequence.
 - `{ 1, 5, 10 } >>> 5` = `[ 1, 5, 10, 5 ]`
 - `5 >>> { 1, 5, 10 }` = `[ 5, 1, 5, 10 ]`
 - `{ 1, 5, 10 } >>> { 1, 2, 3 }` = `[ 1, 5, 10, 1, 2, 3 ]`
+
+> ### Self (`#`)
+
+When used in a ternary statement involving an array, the `#` symbol can be used to return an existing value, which is useful when you only want *some* values in an array to change:
+
+- `{ 1, 5, 10 } <= 5 ? "MISS" : #` = `[ MISS, MISS, 10 ]`
 
 
 
