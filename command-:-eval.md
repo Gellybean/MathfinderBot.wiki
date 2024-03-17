@@ -13,7 +13,7 @@ Usage:
 
 It's in the name. Mathfinder allows you to perform basic mathematical operations using addition, subtraction, multiply, and divide. Keep in mind, numbers in MF-Bot are integers only, so any operations applied to them return whole numbers only.
 
-Check out the [guide to operators](https://github.com/Gellybean/MathfinderBot/wiki/guide-:-operators) for more information.
+For an in-depth look into the various operators of Mathfinder, check out the guide [here](https://github.com/Gellybean/MathfinderBot/wiki/guide-:-operators).
 
 
 ## Dice ( `d` `h` `l` `r` )
