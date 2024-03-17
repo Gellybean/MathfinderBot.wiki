@@ -32,17 +32,43 @@ Arrays can be modified by addition, multiplication, equality operators, etc.
 - `{ 1, 5, 10 } + 5` = `[ 6, 10, 15 ]`
 - `{ 1, 5, 10 } * 5` = `[ 5, 25, 50 ]`
 
-###
+> ###
 
 - `{ 1, 5, 10 } > 5` = `[True. False, False]`
 - `{ 1, 5, 10 } > 5 ? "HIT":"MISS"` = `[HIT, MISS, MISS]`
 
-### > Self (`#`)
+> ### Initialization
+
+- `{} + 5` = `[ 0, 0, 0, 0, 0 ]`
+
+Adding a number to an empty array initializes the count. By default, all values are set to 0.
+
+> ### Self (`#`)
 
 The `#` symbol returns the existing value, which is useful when you only want *some* values in an array to change...
 
 - `{ 1, 5, 10 } <= 5 ? "MISS" : #` = `[ MISS, MISS, 10 ]`
 
-### > 
+> ### Push (`<<`)
+
+You can "push" values to an array using this operator:
+
+- `{ 1, 5, 10 } << 5` = `[ 5, 5, 5 ]`
+- `{} + 5 << 5` = `[ 5, 5, 5, 5, 5 ]`
+
+Pushing values like this can be useful for generating a group of dice rolls. For instance, `{} + 3 << 1d20` will create an array of 3 randomly generated numbers. When paired with functions, however, the `<<` operator can assign values more dynamically:
+
+- `{ 1, 5, 10, 15 } << -> { _ == 5 ? "FIVE" : _ }` = `[ 1, FIVE, 10, 15 ]`
+- `{} + 5 << -> { i }` = `[ 0, 1, 2, 3, 4 ]`
+
+The above examples use a special function to determine each value in an array. The current value `_` (if any), along with an iterator `i`, are included in these calls.
+
+> ### Pull (`>>`)
+
+You can filter specific values from an array using the push operator. Much like Push, can use a single value or predicate function to determine which values are returned.
+
+- `{ 1, 5, 10 } >> 10` = `[ 10 ]`
+- `{ 1, 5, 10 } >> -> { _ > 4 }` = `[ 5, 10]`
+ 
 
 
