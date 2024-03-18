@@ -16,10 +16,10 @@ Just like a calculator, certain operators take precedent over others when being 
 | Append      | >>>       | Binary      | Append values to a collection               |
 | Push        | <<        | Binary      | Change values in a collection               |
 | Pull        | >>        | Binary      | Get specified values from collection        |
-| Greater...  | >         | Binary      | Returns true is left is greater             |
+| Greater...  | >         | Binary      | Returns true if left is greater             |
 | ...or Equal | >=        | Binary      | Returns true if left is greater or equal    |
-| Lesser...   | <         | Binary      | Returns true is left is lesser              |
-| ...or Equal | <=        | Binary      | Returns true is left is lesser or equal     |
+| Lesser...   | <         | Binary      | Returns true if left is lesser              |
+| ...or Equal | <=        | Binary      | Returns true if left is lesser or equal     |
 | Equals      | ==        | Binary      | Returns true if both values are equal       |
 | Not Equals  | !=        | Binary      | Returns true if both values are not equal   |
 | Get Bonus   | $?        | Binary      | Gets specified bonus type value from stat   |
