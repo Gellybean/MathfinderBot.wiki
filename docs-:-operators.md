@@ -27,5 +27,5 @@ Just like a calculator, certain operators take precedent over others when being 
 | And         | &&        | Binary      | Returns true if both values are true        |
 | Ternary     | ? :       | Ternary     | Returns left if true, right if false        |
 | Assignment  | =, +=, ...| Binary      | Assigns values to variables                 |
-| Pipe        | \|        | Terminator  | Ends expr and returns value to next expr.   | 
+| Pipe        | \|        | Terminator  | Returns value from previous expression      | 
 | Semicolon   | ;         | Terminator  | Ends an expression                          |
