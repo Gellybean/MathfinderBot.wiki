@@ -27,6 +27,6 @@ Just like a calculator, certain operators take precedent over others when being 
 | Equals      | ==        |
 | Not Equals  | !=        |
 | Get Bonus   | $?        |
-| Or          | ||        |
+| Or          | \|\|      |
 | And         | &&        |
 | Ternary     | ?         |
