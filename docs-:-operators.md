@@ -30,3 +30,4 @@ Just like a calculator, certain operators take precedent over others when being 
 | Or          | \|\|      |
 | And         | &&        |
 | Ternary     | ?         |
+| Pipe        | |         |
