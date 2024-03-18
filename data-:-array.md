@@ -25,6 +25,10 @@ You can also use negative numbers in arrays, such as: `ARRAY[-1]` This indicates
 
 - Returns a single random element from an array
 
+> ### [^^]
+
+- Returns length of array
+
 ## Operator Interactions
 
 Arrays can be modified by addition, multiplication, equality operators, etc. 
