@@ -28,6 +28,6 @@ Just like a calculator, certain operators take precedent over others when being 
 | Get Bonus   | $?        |
 | Or          | \|\|      |
 | And         | &&        |
-| Ternary     | ?         |
+| Ternary     | ? :       |
 | Assignment  | =, +=, ...|
 | Pipe        | \|        |
