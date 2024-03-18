@@ -17,7 +17,6 @@ Just like a calculator, certain operators take precedent over others when being 
 | Add         | +         |
 | Subtract    | -         |
 | Append      | >>>       |
-| Base        | @         |
 | Push        | <<        |
 | Pull        | >>        |
 | Greater...  | >         |
