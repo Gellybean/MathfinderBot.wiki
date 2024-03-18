@@ -4,8 +4,8 @@ Just like a calculator, certain operators take precedent over others when being 
 
 | Name        | Character | Interaction | Description                                 | Example                         |
 | :---        | :---:     | :---:       | :---                                        | :---
-| Not         | !         | Unary       | Returns the opposite of a true/false value  | !ISRAGE ? "meow" : "MEOW"
-| Base        | @         | Unary       | Gets base value of a Stat                   | @STAT
+| Not         | !         | Unary       | Returns the opposite of a true/false value  | 
+| Base        | @         | Unary       | Gets base value of a Stat                   | 
 | Remove      | \         | Unary       | Deletes the attached variable               |
 | Roll        | &         | Unary       | Shorthand for `1d20+`                       |
 | Multiply    | *         | Binary      | Multiplies two values                       |
