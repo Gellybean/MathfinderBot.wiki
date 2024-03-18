@@ -18,7 +18,7 @@ It's in the name. Mathfinder allows you to perform basic mathematical operations
 
 Dice are for generating random numbers through simulated dice rolls. To "roll" two twenty-sided dice, the expression would be `2d20`. To roll two twenty-sided dice and keep the [h]ighest, you could do `2d20h1`. In order to keep the [l]owest, the expression would be `2d20l1` instead. If you wanted to roll 2d6 and [r]eroll any 1s that come up: `2d6r1`
 
-For an in-depth look into the various operators of Mathfinder, check out the guide [here](https://github.com/Gellybean/MathfinderBot/wiki/guide-:-operators).
+For an in-depth look into the various operators of Mathfinder, check out the guide [here](https://github.com/Gellybean/MathfinderBot/wiki/docs-:-operators).
 
 ## Assignment ( `=` )
 
