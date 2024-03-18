@@ -2,31 +2,30 @@
 
 Just like a calculator, certain operators take precedent over others when being evaluated. Multiplication happens before addition, division before subtraction, etc. The following table lists operation priority from highest to lowest.
 
-| Name        | Character | Interaction |
-| :---        | :---:     | :---:       |
-| Not         | !         | Unary       |
-| Base        | @         | Unary       |
-| Remove      | \         | Unary       |
-| Roll        | &         | Unary       |
-| Base        | @         | Unary       |
-| Multiply    | *         | Binary      |
-| Divide      | /         | Binary      |
-| Modulo      | %         | Binary      |
-| Add         | +         | Binary      |
-| Subtract    | -         | Binary      |
-| Append      | >>>       | Binary      |
-| Push        | <<        | Binary      |
-| Pull        | >>        | Binary      |
-| Greater...  | >         | Binary      |
-| ...or Equal | >=        | Binary      |
-| Less...     | <         | Binary      |
-| ...or Equal | <=        | Binary      |
-| Equals      | ==        | Binary      |
-| Not Equals  | !=        | Binary      |
-| Get Bonus   | $?        | Binary      |
-| Or          | \|\|      | Binary      |
-| And         | &&        | Binary      |
-| Ternary     | ? :       | Ternary     |
-| Assignment  | =, +=, ...| Binary      |
-| Pipe        | \|        | Terminator  |
-| Semicolon   | ;         | Terminator  |
+| Name        | Character | Interaction | Description                                 | Example                         |
+| :---        | :---:     | :---:       | :---                                        | :---
+| Not         | !         | Unary       | Returns the opposite of a true/false value  | !ISRAGE ? "meow" : "MEOW"
+| Base        | @         | Unary       | Gets base value of a Stat                   | @STAT
+| Remove      | \         | Unary       | Deletes the attached variable               |
+| Roll        | &         | Unary       | Shorthand for `1d20+`                       |
+| Multiply    | *         | Binary      | Multiplies two values                       |
+| Divide      | /         | Binary      | Divides two values                          |
+| Modulo      | %         | Binary      | Gets the modulus of two values              |
+| Add         | +         | Binary      | Adds to values                              |
+| Subtract    | -         | Binary      | Subtracts two values                        |
+| Append      | >>>       | Binary      | Append values to a collection               |
+| Push        | <<        | Binary      | Change values in a collection               |
+| Pull        | >>        | Binary      | Get specified values from collection        |
+| Greater...  | >         | Binary      | Returns true is left is greater             |
+| ...or Equal | >=        | Binary      | Returns true if left is greater or equal    |
+| Lesser...   | <         | Binary      | Returns true is left is lesser              |
+| ...or Equal | <=        | Binary      | Returns true is left is lesser or equal     |
+| Equals      | ==        | Binary      | Returns true if both values are equal       |
+| Not Equals  | !=        | Binary      | Returns true if both values are not equal   |
+| Get Bonus   | $?        | Binary      | Gets specified bonus type value from stat   |
+| Or          | \|\|      | Binary      | Returns true if either values are true      |
+| And         | &&        | Binary      | Returns true if both values are true        |
+| Ternary     | ? :       | Ternary     | Returns left if true, right if false        |
+| Assignment  | =, +=, ...| Binary      | Assigns values to variables                 |
+| Pipe        | \|        | Terminator  | Ends and returns value to following expr    |
+| Semicolon   | ;         | Terminator  | Ends an expression                          |
