@@ -8,6 +8,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Base        | @         | Unary       | Gets base value of a Stat                   | 
 | Remove      | \         | Unary       | Deletes the attached variable               |
 | Roll        | &         | Unary       | Shorthand for `1d20+`                       |
+| ToStr       | %         | Unary       | Returns string version of value             | 
 | Multiply    | *         | Binary      | Multiplies two values                       |
 | Divide      | /         | Binary      | Divides two values                          |
 | Modulo      | %         | Binary      | Gets the modulus of two values              |
