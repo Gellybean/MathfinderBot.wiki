@@ -5,7 +5,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Name        | Character | Interaction | Description                                 | Example                         |
 | :---        | :---:     | :---:       | :---                                        | :---
 | Not         | !         | Unary       | Returns the opposite of a true/false value  | `!(value > 10)`
-| Base        | @         | Unary       | Gets base value of a Stat                   | `RANKS = @SKILL_ACROBATICS`
+| Base        | @         | Unary       | Gets base value of a Stat                   | `RANKS = @SKL_ACR`
 | Remove      | \         | Unary       | Deletes the attached variable               |
 | Roll        | &         | Unary       | Shorthand for `1d20+`                       |
 | ToStr       | %         | Unary       | Returns string version of value             | 
