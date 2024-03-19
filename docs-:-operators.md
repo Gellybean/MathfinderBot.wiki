@@ -6,8 +6,8 @@ Just like a calculator, certain operators take precedent over others when being 
 | :---        | :---:     | :---:       | :---                                        | :---
 | Not         | !         | Unary       | Returns the opposite of a true/false value  | `!(value > 10)`
 | Base        | @         | Unary       | Gets base value of a Stat                   | `RANKS = @SKL_ACR`
-| Remove      | \         | Unary       | Deletes the attached variable               |
-| Roll        | &         | Unary       | Shorthand for `1d20+`                       |
+| Remove      | \         | Unary       | Deletes the attached variable               | `\VARIABLE`
+| Roll        | &         | Unary       | Shorthand for `1d20+`                       | `&5` `&ATK_BONUS`
 | ToStr       | %         | Unary       | Returns string version of value             | 
 | Multiply    | *         | Binary      | Multiplies two values                       |
 | Divide      | /         | Binary      | Divides two values                          |
