@@ -4,8 +4,8 @@ Just like a calculator, certain operators take precedent over others when being 
 
 | Name        | Character | Interaction | Description                                 | Example                         |
 | :---        | :---:     | :---:       | :---                                        | :---
-| Not         | !         | Unary       | Returns the opposite of a true/false value  | `!TRUE` == `FALSE`
-| Base        | @         | Unary       | Gets base value of a Stat                   | 
+| Not         | !         | Unary       | Returns the opposite of a true/false value  | `!(value > 10)`
+| Base        | @         | Unary       | Gets base value of a Stat                   | `RANKS = @SKILL_ACROBATICS`
 | Remove      | \         | Unary       | Deletes the attached variable               |
 | Roll        | &         | Unary       | Shorthand for `1d20+`                       |
 | ToStr       | %         | Unary       | Returns string version of value             | 
