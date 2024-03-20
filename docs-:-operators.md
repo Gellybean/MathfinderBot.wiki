@@ -24,7 +24,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Equals      | ==        | Binary      | Returns true if both values are equal       |
 | Not Equals  | !=        | Binary      | Returns true if both values are not equal   |
 | Get Bonus   | $?        | Binary      | Gets specified bonus type value from stat   | `STAT $? ENHANCEMENT`
-| Or          | \|\|      | Binary      | Returns true if either values are true      | `VALUE > 5 \|\| IS_EPIC` 
+| Or          | \|\|      | Binary      | Returns true if either values are true      | `VALUE < 5 \|\| IS_EPIC` 
 | And         | &&        | Binary      | Returns true if both values are true        | 
 | Ternary     | ? :       | Ternary     | Returns left if true, right if false        |
 | Assignment  | =, +=, ...| Binary      | Assigns values to variables                 |
