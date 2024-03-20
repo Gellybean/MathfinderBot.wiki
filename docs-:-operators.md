@@ -15,7 +15,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Add         | +         | Binary      | Adds to values                              | `7 + 7`
 | Subtract    | -         | Binary      | Subtracts two values                        | `8 - 8`
 | Append      | >>>       | Binary      | Append values to a collection               | `{1, 2, 3} >>> 4`
-| Push        | <<        | Binary      | Change values in a collection               | `{} + 5 << 1d20`
+| Push        | <<        | Binary      | Change values in a collection               | `{0,0,0} << 1d20`
 | Pull        | >>        | Binary      | Get specified values from collection        | `{1, 2, 3} >> 3`
 | Greater...  | >         | Binary      | Returns true if left is greater             |
 | ...or Equal | >=        | Binary      | Returns true if left is greater or equal    |
