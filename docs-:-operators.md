@@ -12,7 +12,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Multiply    | *         | Binary      | Multiplies two values                       | `4 * 4`
 | Divide      | /         | Binary      | Divides two values                          | `5 / 5`
 | Modulo      | %         | Binary      | Gets the modulus of two values              | `6 % 6`
-| Add         | +         | Binary      | Adds to values                              | `7 + 7`
+| Add         | +         | Binary      | Adds two values                             | `7 + 7`
 | Subtract    | -         | Binary      | Subtracts two values                        | `8 - 8`
 | Append      | >>>       | Binary      | Append values to a collection               | `{1, 2, 3} >>> 4`
 | Push        | <<        | Binary      | Change values in a collection               | `{0,0,0} << 1d20`
