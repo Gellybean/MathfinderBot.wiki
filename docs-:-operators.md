@@ -9,11 +9,11 @@ Just like a calculator, certain operators take precedent over others when being 
 | Remove      | \         | Unary       | Deletes the attached variable               | `\VARIABLE`
 | Roll        | &         | Unary       | Shorthand for `1d20+`                       | `&5` `&ATK_BONUS`
 | ToStr       | %         | Unary       | Returns string version of value             | `"The value is " + %5`
-| Multiply    | *         | Binary      | Multiplies two values                       | `4 * 4`
-| Divide      | /         | Binary      | Divides two values                          | `5 / 5`
-| Modulo      | %         | Binary      | Gets the modulus of two values              | `6 % 6`
-| Add         | +         | Binary      | Adds two values                             | `7 + 7`
-| Subtract    | -         | Binary      | Subtracts two values                        | `8 - 8`
+| Multiply    | *         | Binary      | Multiplies two values                       | `4 * 5`
+| Divide      | /         | Binary      | Divides two values                          | `5 / 6`
+| Modulo      | %         | Binary      | Gets the modulus of two values              | `6 % 7`
+| Add         | +         | Binary      | Adds two values                             | `7 + 8`
+| Subtract    | -         | Binary      | Subtracts two values                        | `8 - 9`
 | Append      | >>>       | Binary      | Append values to a collection               | `{1, 2, 3} >>> 4`
 | Push        | <<        | Binary      | Change values in a collection               | `{0,0,0} << 1d20`
 | Pull        | >>        | Binary      | Get specified values from collection        | `{1, 2, 3} >> 3`
