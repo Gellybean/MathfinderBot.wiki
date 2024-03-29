@@ -28,7 +28,7 @@ Just like a calculator, certain operators take precedent over others when being 
 | Get Bonus   | $?        | Binary      | Gets specified bonus type value from stat   | `STAT $? ENHANCEMENT`
 | Or          | \|\|      | Binary      | Returns true if either values are true      | `VALUE < 5 \|\| IS_EPIC` 
 | And         | &&        | Binary      | Returns true if both values are true        | 
-| If          | ??        | Ternary     | Begins an if statement                      | `1 ?? 0 ? {print(TRUE)} : {print(FALSE)}`
+| If          | ??        | Ternary     | Begins an if statement (optional else)      | `1 ?? {print(TRUE)} : {print(FALSE)}`
 | Ternary     | ? :       | Ternary     | Returns left if true, right if false        | `1 > 0 ? TRUE : FALSE`
 | Assignment  | =, +=, ...| Binary      | Assigns values to variables                 |
 | Pipe        | \|        | Terminator  | Returns value to following expression       | 
