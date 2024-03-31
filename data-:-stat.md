@@ -1,3 +1,3 @@
 #Notes
 
-Stats are numbers with internal sub-values that represent bonuses, or for any other reason you wish to track a se
+When a number is assigned to a variable, it becomes a stat. Stats are numbers with internal sub-values that represent bonuses. 
