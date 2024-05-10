@@ -7,12 +7,15 @@ An Array is a collection of values. When an Array is called, its values are eval
 ## Members
 
 > LEN
+
 Returns array length.
 
 > IDX
+
 Shorthand for LEN - 1.
 
 > KEY(index)
+
 Returns index key (or `%` if none).
 
 ## Indexes
