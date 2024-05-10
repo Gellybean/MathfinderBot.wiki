@@ -4,6 +4,17 @@ Syntax: `{ value, value, ... }`
 
 An Array is a collection of values. When an Array is called, its values are evaluated before returning. For example, a stored expression of ``` `1d20` ``` will first "roll" before displaying its value.
 
+## Members
+
+> LEN
+Returns array length.
+
+> IDX
+Shorthand for LEN - 1.
+
+> KEY(index)
+Returns index key (or `%` if none).
+
 ## Indexes
 Values within an array can be called and referenced individually through the value's index, starting at 0. 
 
